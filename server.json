@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "net.diofis/babelii",
+  "description": "Buy phone credit, data packages, PLN tokens, bills and game vouchers in Indonesia via an AI agent.",
+  "title": "Babelii Commerce",
+  "version": "1.1.2",
+  "websiteUrl": "https://babelii.diofis.net/ai",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://babelii.diofis.net/mcp/commerce/"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/diofis-enterprise/babelii-mcp",
+    "source": "github"
+  }
+}

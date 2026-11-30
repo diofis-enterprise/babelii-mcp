@@ -1,0 +1,25 @@
+{
+  "name": "babelii-mcp",
+  "version": "1.7.0",
+  "private": true,
+  "description": "Connect AI agents to Babelii for Indonesian mobile credit, data packages, PLN tokens, e-wallet top-ups and bill payments.",
+  "homepage": "https://babelii.diofis.net/en/ai",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/diofis-enterprise/babelii-mcp.git"
+  },
+  "author": {
+    "name": "Diofis Enterprise",
+    "url": "https://diofis.net"
+  },
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "indonesia",
+    "ppob",
+    "commerce",
+    "mobile-credit",
+    "bill-payments",
+    "ai-agents"
+  ]
+}
