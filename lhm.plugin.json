@@ -936,5 +936,36 @@
     }
   ],
   "version": "1.7.0",
-  "icon": "https://raw.githubusercontent.com/diofis-enterprise/babelii-mcp/main/assets/babelii.png"
+  "icon": "https://raw.githubusercontent.com/diofis-enterprise/babelii-mcp/main/assets/babelii.png",
+  "category": "business",
+  "localizations": [
+    {
+      "locale": "en-US",
+      "name": "Babelii Commerce",
+      "description": "Connect AI agents to Babelii for Indonesian mobile credit, data packages, PLN tokens, e-wallet top-ups and bill payments.",
+      "tags": [
+        "mcp",
+        "indonesia",
+        "ppob",
+        "commerce",
+        "mobile-credit",
+        "bill-payments",
+        "ai-agents"
+      ]
+    },
+    {
+      "locale": "id-ID",
+      "name": "Babelii Commerce",
+      "description": "Hubungkan agen AI ke Babelii untuk membeli pulsa, paket data, token PLN, isi saldo dompet digital, dan membayar tagihan di Indonesia.",
+      "tags": [
+        "mcp",
+        "indonesia",
+        "ppob",
+        "commerce",
+        "mobile-credit",
+        "bill-payments",
+        "ai-agents"
+      ]
+    }
+  ]
 }
