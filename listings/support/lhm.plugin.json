@@ -15,7 +15,20 @@
     "ppob",
     "support",
     "help",
-    "order-status"
+    "order-status",
+    "babelii",
+    "babeli",
+    "babelii-support",
+    "babeli-support",
+    "customer-support",
+    "support-tickets",
+    "mcp-server",
+    "helpdesk",
+    "ticket",
+    "faq",
+    "customer-service",
+    "commerce",
+    "ai-agents"
   ],
   "tools": [
     {
@@ -353,6 +366,62 @@
       "locale": "id-ID",
       "name": "Babelii Support",
       "description": "Cari artikel bantuan resmi Babelii, periksa status pesanan, dapatkan rekomendasi produk, serta buka dan ikuti tiket dukungan. Tanpa login Babelii."
+    }
+  ],
+  "resources": [
+    {
+      "description": "Privacy policy (public page of babelii.diofis.net)",
+      "mimeType": "text/markdown",
+      "name": "privacy",
+      "title": "Kebijakan privasi",
+      "uri": "babelii://page/privacy"
+    },
+    {
+      "description": "Terms of service (public page of babelii.diofis.net)",
+      "mimeType": "text/markdown",
+      "name": "terms",
+      "title": "Syarat layanan",
+      "uri": "babelii://page/terms"
+    },
+    {
+      "description": "Refund policy (public page of babelii.diofis.net)",
+      "mimeType": "text/markdown",
+      "name": "refund",
+      "title": "Kebijakan pengembalian dana",
+      "uri": "babelii://page/refund"
+    },
+    {
+      "description": "Using Babelii with AI (public page of babelii.diofis.net)",
+      "mimeType": "text/markdown",
+      "name": "ai-guide",
+      "title": "Panduan memakai Babelii lewat AI",
+      "uri": "babelii://page/ai-guide"
+    }
+  ],
+  "prompts": [
+    {
+      "arguments": [
+        {
+          "description": "Nomor pesanan",
+          "name": "nomor_pesanan",
+          "required": true
+        }
+      ],
+      "description": "Check an order's status",
+      "name": "cek_pesanan",
+      "title": "Cek status pesanan"
+    },
+    {
+      "arguments": [
+        {
+          "description": "Masalah yang dihadapi",
+          "name": "masalah",
+          "required": true
+        }
+      ],
+      "description": "Ask the team for help",
+      "name": "buka_tiket",
+      "title": "Minta bantuan tim"
     }
   ]
 }
