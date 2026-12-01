@@ -39,6 +39,8 @@ Gemini CLI:
     gemini mcp add --transport http --scope user babelii-commerce https://babelii.diofis.net/mcp/commerce/
     gemini mcp list
 
+[Panduan lengkap LobeHub](https://babelii.diofis.net/ai/lobehub).
+
 Di LobeHub, tambahkan koneksi MCP jarak jauh menggunakan alamat berikut:
 
     https://babelii.diofis.net/mcp/commerce/

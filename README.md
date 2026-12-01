@@ -45,6 +45,8 @@ The public endpoint accepts connections without a Babelii account or API key. It
 
 ### LobeHub
 
+[Complete LobeHub setup guide](https://babelii.diofis.net/en/ai/lobehub)
+
 Add a remote MCP server using the Streamable HTTP endpoint above. Select **Babelii Commerce** if it appears in the marketplace, or enter the endpoint in your custom MCP connection settings.
 
 ### JSON configuration
