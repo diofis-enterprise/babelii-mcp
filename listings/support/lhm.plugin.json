@@ -32,37 +32,33 @@
   ],
   "tools": [
     {
-      "annotations": {
-        "destructiveHint": false,
-        "idempotentHint": true,
-        "openWorldHint": false,
-        "readOnlyHint": true,
-        "title": "Kenali layanan pelanggan"
-      },
+      "name": "discover_support",
+      "title": "Kenali layanan pelanggan",
       "description": "What customer service can and cannot do, the ticket rules, and whether this connection is anonymous or tied to an account.",
       "inputSchema": {
-        "properties": {},
         "type": "object",
+        "properties": {},
         "title": "discover_supportArguments"
       },
-      "name": "discover_support",
       "outputSchema": {
         "type": "object",
         "additionalProperties": true,
         "title": "discover_supportDictOutput"
       },
-      "title": "Kenali layanan pelanggan"
-    },
-    {
       "annotations": {
+        "title": "Kenali layanan pelanggan",
+        "readOnlyHint": true,
         "destructiveHint": false,
         "idempotentHint": true,
-        "openWorldHint": false,
-        "readOnlyHint": true,
-        "title": "Cari artikel bantuan"
-      },
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "search_help",
+      "title": "Cari artikel bantuan",
       "description": "Retrieve approved help articles about how Babelii works (ordering, payment by link, tracking, limits, policies). Answer only from the returned references; if none fit, say so and offer a ticket. Never use them as a current price, balance or order status.",
       "inputSchema": {
+        "type": "object",
         "properties": {
           "query": {
             "title": "Query",
@@ -72,27 +68,27 @@
         "required": [
           "query"
         ],
-        "type": "object",
         "title": "search_helpArguments"
       },
-      "name": "search_help",
       "outputSchema": {
         "type": "object",
         "additionalProperties": true,
         "title": "search_helpDictOutput"
       },
-      "title": "Cari artikel bantuan"
-    },
-    {
       "annotations": {
+        "title": "Cari artikel bantuan",
+        "readOnlyHint": true,
         "destructiveHint": false,
         "idempotentHint": true,
-        "openWorldHint": false,
-        "readOnlyHint": true,
-        "title": "Rekomendasi produk dari Abel"
-      },
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "find_products",
+      "title": "Rekomendasi produk dari Abel",
       "description": "Consult Babelii's product adviser: it interprets the customer's need (for example \"paket data XL murah untuk 3 hari\") and returns current catalogue recommendations with price, volume, validity, availability and a buy_url. Prices come only from this result. It never orders; the customer completes the purchase through buy_url. Limited per caller; use once per question, and a clarification in the result means ask the customer. An outside agent calling this tool is not Abel.",
       "inputSchema": {
+        "type": "object",
         "properties": {
           "message": {
             "title": "Message",
@@ -102,27 +98,27 @@
         "required": [
           "message"
         ],
-        "type": "object",
         "title": "find_productsArguments"
       },
-      "name": "find_products",
       "outputSchema": {
         "type": "object",
         "additionalProperties": true,
         "title": "find_productsDictOutput"
       },
-      "title": "Rekomendasi produk dari Abel"
-    },
-    {
       "annotations": {
+        "title": "Rekomendasi produk dari Abel",
+        "readOnlyHint": true,
         "destructiveHint": false,
         "idempotentHint": true,
-        "openWorldHint": false,
-        "readOnlyHint": true,
-        "title": "Status pesanan"
-      },
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "order_status",
+      "title": "Status pesanan",
       "description": "Use exactly one selector. A bare order_number gives coarse status only. A full track_url copied from the customer's checkout page unlocks the details; never invent or guess one. order_id works only for a connected account that owns the order. Never ask for passwords, PIN or OTP.",
       "inputSchema": {
+        "type": "object",
         "properties": {
           "order_number": {
             "anyOf": [
@@ -161,27 +157,27 @@
             "title": "Order Id"
           }
         },
-        "type": "object",
         "title": "order_statusArguments"
       },
-      "name": "order_status",
       "outputSchema": {
         "type": "object",
         "additionalProperties": true,
         "title": "order_statusDictOutput"
       },
-      "title": "Status pesanan"
+      "annotations": {
+        "title": "Status pesanan",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
     },
     {
-      "annotations": {
-        "destructiveHint": false,
-        "idempotentHint": false,
-        "openWorldHint": false,
-        "readOnlyHint": false,
-        "title": "Buka tiket ke staf"
-      },
+      "name": "contact_support",
+      "title": "Buka tiket ke staf",
       "description": "Open a support ticket for staff, only after the help articles (search_help, or search_knowledge on the account endpoint) did not solve the problem or the customer asks for a person. name is required; contact (phone or email) and order_number are optional. Also accepts bug reports, account issues, general questions and feature requests without a transaction. For bugs, bug_details may contain page_url, steps, expected, actual and environment. Returns a reference and, for anonymous callers, a one-time access_code: give both to the customer exactly as returned. Limited per caller; do not retry the same ticket.",
       "inputSchema": {
+        "type": "object",
         "properties": {
           "name": {
             "title": "Name",
@@ -260,27 +256,27 @@
           "subject",
           "message"
         ],
-        "type": "object",
         "title": "contact_supportArguments"
       },
-      "name": "contact_support",
       "outputSchema": {
         "type": "object",
         "additionalProperties": true,
         "title": "contact_supportDictOutput"
       },
-      "title": "Buka tiket ke staf"
-    },
-    {
       "annotations": {
+        "title": "Buka tiket ke staf",
+        "readOnlyHint": false,
         "destructiveHint": false,
         "idempotentHint": false,
-        "openWorldHint": false,
-        "readOnlyHint": false,
-        "title": "Balas tiket dukungan"
-      },
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "reply_ticket",
+      "title": "Balas tiket dukungan",
       "description": "Add information to an existing ticket after the user requests it. Anonymous callers need the reference and access_code. Connected accounts may reply only to their own tickets. A reply reopens a closed ticket. Writes data, so do not retry a successful reply.",
       "inputSchema": {
+        "type": "object",
         "properties": {
           "reference": {
             "title": "Reference",
@@ -307,27 +303,27 @@
           "reference",
           "message"
         ],
-        "type": "object",
         "title": "reply_ticketArguments"
       },
-      "name": "reply_ticket",
       "outputSchema": {
         "type": "object",
         "additionalProperties": true,
         "title": "reply_ticketDictOutput"
       },
-      "title": "Balas tiket dukungan"
+      "annotations": {
+        "title": "Balas tiket dukungan",
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
     },
     {
-      "annotations": {
-        "destructiveHint": false,
-        "idempotentHint": true,
-        "openWorldHint": false,
-        "readOnlyHint": true,
-        "title": "Status tiket"
-      },
+      "name": "ticket_status",
+      "title": "Status tiket",
       "description": "Status and staff replies of a ticket. Anonymous callers need the reference and the access_code from contact_support; a connected account needs only the reference of its own ticket.",
       "inputSchema": {
+        "type": "object",
         "properties": {
           "reference": {
             "title": "Reference",
@@ -349,79 +345,76 @@
         "required": [
           "reference"
         ],
-        "type": "object",
         "title": "ticket_statusArguments"
       },
-      "name": "ticket_status",
       "outputSchema": {
         "type": "object",
         "additionalProperties": true,
         "title": "ticket_statusDictOutput"
       },
-      "title": "Status tiket"
-    }
-  ],
-  "localizations": [
-    {
-      "locale": "id-ID",
-      "name": "Babelii Support",
-      "description": "Cari artikel bantuan resmi Babelii, periksa status pesanan, dapatkan rekomendasi produk, serta buka dan ikuti tiket dukungan. Tanpa login Babelii."
+      "annotations": {
+        "title": "Status tiket",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
     }
   ],
   "resources": [
     {
-      "description": "Privacy policy (public page of babelii.diofis.net)",
-      "mimeType": "text/markdown",
       "name": "privacy",
       "title": "Kebijakan privasi",
-      "uri": "babelii://page/privacy"
+      "uri": "babelii://page/privacy",
+      "description": "Privacy policy (public page of babelii.diofis.net)",
+      "mimeType": "text/markdown"
     },
     {
-      "description": "Terms of service (public page of babelii.diofis.net)",
-      "mimeType": "text/markdown",
       "name": "terms",
       "title": "Syarat layanan",
-      "uri": "babelii://page/terms"
+      "uri": "babelii://page/terms",
+      "description": "Terms of service (public page of babelii.diofis.net)",
+      "mimeType": "text/markdown"
     },
     {
-      "description": "Refund policy (public page of babelii.diofis.net)",
-      "mimeType": "text/markdown",
       "name": "refund",
       "title": "Kebijakan pengembalian dana",
-      "uri": "babelii://page/refund"
+      "uri": "babelii://page/refund",
+      "description": "Refund policy (public page of babelii.diofis.net)",
+      "mimeType": "text/markdown"
     },
     {
-      "description": "Using Babelii with AI (public page of babelii.diofis.net)",
-      "mimeType": "text/markdown",
       "name": "ai-guide",
       "title": "Panduan memakai Babelii lewat AI",
-      "uri": "babelii://page/ai-guide"
+      "uri": "babelii://page/ai-guide",
+      "description": "Using Babelii with AI (public page of babelii.diofis.net)",
+      "mimeType": "text/markdown"
     }
   ],
   "prompts": [
     {
+      "name": "cek_pesanan",
+      "title": "Cek status pesanan",
+      "description": "Check an order's status",
       "arguments": [
         {
-          "description": "Nomor pesanan",
           "name": "nomor_pesanan",
+          "description": "Nomor pesanan",
           "required": true
         }
-      ],
-      "description": "Check an order's status",
-      "name": "cek_pesanan",
-      "title": "Cek status pesanan"
+      ]
     },
     {
+      "name": "buka_tiket",
+      "title": "Minta bantuan tim",
+      "description": "Ask the team for help",
       "arguments": [
         {
-          "description": "Masalah yang dihadapi",
           "name": "masalah",
+          "description": "Masalah yang dihadapi",
           "required": true
         }
-      ],
-      "description": "Ask the team for help",
-      "name": "buka_tiket",
-      "title": "Minta bantuan tim"
+      ]
     }
   ]
 }
