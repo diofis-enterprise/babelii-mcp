@@ -20,6 +20,8 @@ Inventaris endpoint ada di **endpoints.json**, dengan konfigurasi per endpoint d
 
 Repo [babelii-hermes](https://github.com/diofis-enterprise/babelii-hermes) menyediakan plugin dan skill khusus Hermes. Repo ini mendokumentasikan layanan Babelii untuk klien MCP umum. [Skill pembelian publik](https://babelii.diofis.net/ai/skill.md) menjelaskan alur penggunaan.
 
+Deklarasi listing Account dan Support ada di **listings/account/** dan **listings/support/**. Setiap listing memakai endpoint sendiri. **lhm.plugin.json** di root tetap untuk Commerce. Penemuan alat Account mengikuti otorisasi OAuth pelanggan.
+
 ## Sambungkan dari terminal
 
 Gunakan klien yang mendukung MCP jarak jauh dengan Streamable HTTP. Endpoint Commerce publik bisa digunakan tanpa akun atau token Babelii.

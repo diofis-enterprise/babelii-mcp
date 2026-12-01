@@ -1,0 +1,358 @@
+{
+  "author": "Diofis Enterprise",
+  "authorUrl": "https://diofis.net",
+  "icon": "https://raw.githubusercontent.com/diofis-enterprise/babelii-mcp/main/assets/babelii.png",
+  "category": "business",
+  "identifier": "diofis-enterprise-babelii-support",
+  "name": "Babelii Support",
+  "version": "1.7.0",
+  "cloudEndpoint": "https://babelii.diofis.net/mcp/support/",
+  "homepage": "https://github.com/diofis-enterprise/babelii-mcp/blob/main/docs/support.md",
+  "description": "Find approved Babelii help articles, check order status, get product advice, and open or follow support tickets. No Babelii sign-in required.",
+  "tags": [
+    "mcp",
+    "indonesia",
+    "ppob",
+    "support",
+    "help",
+    "order-status"
+  ],
+  "tools": [
+    {
+      "annotations": {
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false,
+        "readOnlyHint": true,
+        "title": "Kenali layanan pelanggan"
+      },
+      "description": "What customer service can and cannot do, the ticket rules, and whether this connection is anonymous or tied to an account.",
+      "inputSchema": {
+        "properties": {},
+        "type": "object",
+        "title": "discover_supportArguments"
+      },
+      "name": "discover_support",
+      "outputSchema": {
+        "type": "object",
+        "additionalProperties": true,
+        "title": "discover_supportDictOutput"
+      },
+      "title": "Kenali layanan pelanggan"
+    },
+    {
+      "annotations": {
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false,
+        "readOnlyHint": true,
+        "title": "Cari artikel bantuan"
+      },
+      "description": "Retrieve approved help articles about how Babelii works (ordering, payment by link, tracking, limits, policies). Answer only from the returned references; if none fit, say so and offer a ticket. Never use them as a current price, balance or order status.",
+      "inputSchema": {
+        "properties": {
+          "query": {
+            "title": "Query",
+            "type": "string"
+          }
+        },
+        "required": [
+          "query"
+        ],
+        "type": "object",
+        "title": "search_helpArguments"
+      },
+      "name": "search_help",
+      "outputSchema": {
+        "type": "object",
+        "additionalProperties": true,
+        "title": "search_helpDictOutput"
+      },
+      "title": "Cari artikel bantuan"
+    },
+    {
+      "annotations": {
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false,
+        "readOnlyHint": true,
+        "title": "Rekomendasi produk dari Abel"
+      },
+      "description": "Consult Babelii's product adviser: it interprets the customer's need (for example \"paket data XL murah untuk 3 hari\") and returns current catalogue recommendations with price, volume, validity, availability and a buy_url. Prices come only from this result. It never orders; the customer completes the purchase through buy_url. Limited per caller; use once per question, and a clarification in the result means ask the customer. An outside agent calling this tool is not Abel.",
+      "inputSchema": {
+        "properties": {
+          "message": {
+            "title": "Message",
+            "type": "string"
+          }
+        },
+        "required": [
+          "message"
+        ],
+        "type": "object",
+        "title": "find_productsArguments"
+      },
+      "name": "find_products",
+      "outputSchema": {
+        "type": "object",
+        "additionalProperties": true,
+        "title": "find_productsDictOutput"
+      },
+      "title": "Rekomendasi produk dari Abel"
+    },
+    {
+      "annotations": {
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false,
+        "readOnlyHint": true,
+        "title": "Status pesanan"
+      },
+      "description": "Use exactly one selector. A bare order_number gives coarse status only. A full track_url copied from the customer's checkout page unlocks the details; never invent or guess one. order_id works only for a connected account that owns the order. Never ask for passwords, PIN or OTP.",
+      "inputSchema": {
+        "properties": {
+          "order_number": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Order Number"
+          },
+          "track_url": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Track Url"
+          },
+          "order_id": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Order Id"
+          }
+        },
+        "type": "object",
+        "title": "order_statusArguments"
+      },
+      "name": "order_status",
+      "outputSchema": {
+        "type": "object",
+        "additionalProperties": true,
+        "title": "order_statusDictOutput"
+      },
+      "title": "Status pesanan"
+    },
+    {
+      "annotations": {
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false,
+        "readOnlyHint": false,
+        "title": "Buka tiket ke staf"
+      },
+      "description": "Open a support ticket for staff, only after the help articles (search_help, or search_knowledge on the account endpoint) did not solve the problem or the customer asks for a person. name is required; contact (phone or email) and order_number are optional. Also accepts bug reports, account issues, general questions and feature requests without a transaction. For bugs, bug_details may contain page_url, steps, expected, actual and environment. Returns a reference and, for anonymous callers, a one-time access_code: give both to the customer exactly as returned. Limited per caller; do not retry the same ticket.",
+      "inputSchema": {
+        "properties": {
+          "name": {
+            "title": "Name",
+            "type": "string"
+          },
+          "subject": {
+            "title": "Subject",
+            "type": "string"
+          },
+          "message": {
+            "title": "Message",
+            "type": "string"
+          },
+          "contact": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Contact"
+          },
+          "order_number": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Order Number"
+          },
+          "category": {
+            "anyOf": [
+              {
+                "enum": [
+                  "general",
+                  "transaction",
+                  "bug",
+                  "account",
+                  "feature",
+                  "testing"
+                ],
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Category"
+          },
+          "bug_details": {
+            "anyOf": [
+              {
+                "additionalProperties": {
+                  "type": "string"
+                },
+                "type": "object"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Bug Details"
+          }
+        },
+        "required": [
+          "name",
+          "subject",
+          "message"
+        ],
+        "type": "object",
+        "title": "contact_supportArguments"
+      },
+      "name": "contact_support",
+      "outputSchema": {
+        "type": "object",
+        "additionalProperties": true,
+        "title": "contact_supportDictOutput"
+      },
+      "title": "Buka tiket ke staf"
+    },
+    {
+      "annotations": {
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false,
+        "readOnlyHint": false,
+        "title": "Balas tiket dukungan"
+      },
+      "description": "Add information to an existing ticket after the user requests it. Anonymous callers need the reference and access_code. Connected accounts may reply only to their own tickets. A reply reopens a closed ticket. Writes data, so do not retry a successful reply.",
+      "inputSchema": {
+        "properties": {
+          "reference": {
+            "title": "Reference",
+            "type": "string"
+          },
+          "message": {
+            "title": "Message",
+            "type": "string"
+          },
+          "access_code": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Access Code"
+          }
+        },
+        "required": [
+          "reference",
+          "message"
+        ],
+        "type": "object",
+        "title": "reply_ticketArguments"
+      },
+      "name": "reply_ticket",
+      "outputSchema": {
+        "type": "object",
+        "additionalProperties": true,
+        "title": "reply_ticketDictOutput"
+      },
+      "title": "Balas tiket dukungan"
+    },
+    {
+      "annotations": {
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false,
+        "readOnlyHint": true,
+        "title": "Status tiket"
+      },
+      "description": "Status and staff replies of a ticket. Anonymous callers need the reference and the access_code from contact_support; a connected account needs only the reference of its own ticket.",
+      "inputSchema": {
+        "properties": {
+          "reference": {
+            "title": "Reference",
+            "type": "string"
+          },
+          "access_code": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Access Code"
+          }
+        },
+        "required": [
+          "reference"
+        ],
+        "type": "object",
+        "title": "ticket_statusArguments"
+      },
+      "name": "ticket_status",
+      "outputSchema": {
+        "type": "object",
+        "additionalProperties": true,
+        "title": "ticket_statusDictOutput"
+      },
+      "title": "Status tiket"
+    }
+  ],
+  "localizations": [
+    {
+      "locale": "id-ID",
+      "name": "Babelii Support",
+      "description": "Cari artikel bantuan resmi Babelii, periksa status pesanan, dapatkan rekomendasi produk, serta buka dan ikuti tiket dukungan. Tanpa login Babelii."
+    }
+  ]
+}

@@ -20,6 +20,8 @@ The endpoint inventory is in **endpoints.json**. Each endpoint has its own confi
 
 The [Hermes repository](https://github.com/diofis-enterprise/babelii-hermes) bundles a Hermes-specific plugin and skills. This repository documents the shared Babelii services for remote MCP clients. The public [buying skill](https://babelii.diofis.net/en/ai/skill.md) provides workflow instructions.
 
+Marketplace declarations are in **listings/account/** and **listings/support/**. Each listing uses its own endpoint. The root **lhm.plugin.json** remains the Commerce declaration. Account tool discovery requires the customer’s OAuth authorization.
+
 ## Connect to Commerce
 
 Babelii Commerce is a hosted MCP service. Use **Streamable HTTP** with this endpoint:
