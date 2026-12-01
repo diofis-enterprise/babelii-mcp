@@ -2,10 +2,10 @@
   "author": "Diofis Enterprise",
   "authorUrl": "https://diofis.net",
   "cloudEndpoint": "https://babelii.diofis.net/mcp/commerce/",
-  "description": "Connect AI agents to Babelii for Indonesian mobile credit, data packages, PLN tokens, e-wallet top-ups and bill payments.",
-  "homepage": "https://babelii.diofis.net/en/ai",
+  "description": "Babelii MCP connects AI agents to Indonesian commerce and customer support. Default connection: Commerce for guest purchases. Choose Account with OAuth for balance and account access, or Support for help and order status, using the linked endpoint guides.",
+  "homepage": "https://github.com/diofis-enterprise/babelii-mcp#choose-an-endpoint",
   "identifier": "diofis-enterprise-babelii-mcp",
-  "name": "Babelii Commerce",
+  "name": "Babelii MCP",
   "prompts": [
     {
       "name": "cari_barang",
@@ -941,8 +941,8 @@
   "localizations": [
     {
       "locale": "en-US",
-      "name": "Babelii Commerce",
-      "description": "Connect AI agents to Babelii for Indonesian mobile credit, data packages, PLN tokens, e-wallet top-ups and bill payments.",
+      "name": "Babelii MCP",
+      "description": "Babelii MCP connects AI agents to Indonesian commerce and customer support. Default connection: Commerce for guest purchases. Choose Account with OAuth for balance and account access, or Support for help and order status, using the linked endpoint guides.",
       "tags": [
         "mcp",
         "indonesia",
@@ -955,8 +955,8 @@
     },
     {
       "locale": "id-ID",
-      "name": "Babelii Commerce",
-      "description": "Hubungkan agen AI ke Babelii untuk membeli pulsa, paket data, token PLN, isi saldo dompet digital, dan membayar tagihan di Indonesia.",
+      "name": "Babelii MCP",
+      "description": "Integrasi MCP Babelii untuk perdagangan dan layanan pelanggan Indonesia. Koneksi bawaan: Commerce untuk pembeli tamu. Pilih Account dengan OAuth untuk saldo dan akses akun, atau Support untuk bantuan dan status pesanan melalui panduan endpoint.",
       "tags": [
         "mcp",
         "indonesia",
