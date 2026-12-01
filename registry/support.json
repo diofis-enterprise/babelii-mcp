@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "net.diofis/babelii-support",
+  "description": "Babelii help for AI agents: official FAQ, order status, product advice and support tickets.",
+  "title": "Babelii Support",
+  "version": "1.0.2",
+  "websiteUrl": "https://babelii.diofis.net/ai#support",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://babelii.diofis.net/mcp/support/"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/diofis-enterprise/babelii-mcp",
+    "source": "github"
+  }
+}

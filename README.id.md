@@ -1,10 +1,24 @@
-# Babelii Commerce MCP
+# Babelii MCP
 
 Babelii adalah platform PPOB dan perdagangan Indonesia yang dikelola PT Data Infra Ekselen dengan nama dagang Diofis Enterprise.
 
 Hubungkan agen AI untuk mencari pulsa, paket data, token PLN, isi saldo dompet digital, dan pembayaran tagihan. Pencarian marketplace juga membantu menemukan barang, makanan, jasa, serta voucher hotspot dari vendor.
 
 [Panduan koneksi](https://babelii.diofis.net/ai) · [Dokumentasi lengkap dan daftar alat](README.md)
+
+## Pilih endpoint
+
+| Endpoint | Autentikasi | Kegunaan |
+| --- | --- | --- |
+| [Babelii Commerce](docs/commerce.md) | Tanpa login | Pencarian produk dan marketplace, penyiapan serta pemesanan dengan persetujuan pembeli. Pembeli tamu membayar lewat tautan. |
+| [Babelii Account](docs/account.md) | OAuth | Alat Commerce dan operasi akun sesuai izin. Persetujuan OAuth menentukan akses akun, pembayaran, serta batas penggunaan. |
+| [Babelii Support](docs/support.md) | Tanpa login | Artikel bantuan resmi, rekomendasi produk, pemeriksaan pesanan, dan tiket dukungan. |
+| [Babelii Marketplace & Help for Claude](docs/claude.md) | Tanpa login | Pencarian barang fisik, artikel bantuan, status pesanan, dan tiket untuk konektor Claude. |
+| [Babelii Marketplace & Help for ChatGPT](docs/openai.md) | Tanpa login | Pencarian barang fisik, artikel bantuan, status pesanan, dan tiket untuk konektor ChatGPT. |
+
+Inventaris endpoint ada di **endpoints.json**, dengan konfigurasi per endpoint di **configs/** dan panduan di **docs/**. File default **mcp.json**, **server.json**, dan **lhm.plugin.json** menjelaskan Commerce yang sudah terdaftar di LobeHub.
+
+Repo [babelii-hermes](https://github.com/diofis-enterprise/babelii-hermes) menyediakan plugin dan skill khusus Hermes. Repo ini mendokumentasikan layanan Babelii untuk klien MCP umum. [Skill pembelian publik](https://babelii.diofis.net/ai/skill.md) menjelaskan alur penggunaan.
 
 ## Sambungkan dari terminal
 

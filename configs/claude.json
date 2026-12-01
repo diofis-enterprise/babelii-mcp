@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "babelii-claude": {
+      "type": "http",
+      "url": "https://babelii.diofis.net/mcp/claude/"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "babelii-openai": {
+      "type": "http",
+      "url": "https://babelii.diofis.net/mcp/openai/"
+    }
+  }
+}

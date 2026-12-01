@@ -1,0 +1,57 @@
+{
+  "name": "Babelii MCP",
+  "publisher": "PT Data Infra Ekselen (Diofis Enterprise)",
+  "endpoints": [
+    {
+      "id": "commerce",
+      "name": "Babelii Commerce",
+      "url": "https://babelii.diofis.net/mcp/commerce/",
+      "transport": "streamable-http",
+      "authentication": "none",
+      "description": "Public product search, marketplace browsing, purchase preparation and confirmed ordering. Guest orders use a payment link.",
+      "configuration": "configs/commerce.json",
+      "documentation": "docs/commerce.md"
+    },
+    {
+      "id": "account",
+      "name": "Babelii Account",
+      "url": "https://babelii.diofis.net/mcp/account/",
+      "transport": "streamable-http",
+      "authentication": "oauth",
+      "description": "Commerce tools plus authorized account operations. OAuth consent controls account access, payment authority and spending limits.",
+      "configuration": "configs/account.json",
+      "documentation": "docs/account.md",
+      "protectedResourceMetadata": "https://babelii.diofis.net/.well-known/oauth-protected-resource/mcp/account"
+    },
+    {
+      "id": "support",
+      "name": "Babelii Support",
+      "url": "https://babelii.diofis.net/mcp/support/",
+      "transport": "streamable-http",
+      "authentication": "none",
+      "description": "Official help, product advice, order lookup and support tickets.",
+      "configuration": "configs/support.json",
+      "documentation": "docs/support.md"
+    },
+    {
+      "id": "claude",
+      "name": "Babelii Marketplace & Help for Claude",
+      "url": "https://babelii.diofis.net/mcp/claude/",
+      "transport": "streamable-http",
+      "authentication": "none",
+      "description": "Physical-goods discovery, approved help, order status and support tickets for the Claude connector.",
+      "configuration": "configs/claude.json",
+      "documentation": "docs/claude.md"
+    },
+    {
+      "id": "openai",
+      "name": "Babelii Marketplace & Help for ChatGPT",
+      "url": "https://babelii.diofis.net/mcp/openai/",
+      "transport": "streamable-http",
+      "authentication": "none",
+      "description": "Physical-goods discovery, approved help, order status and support tickets for the ChatGPT connector.",
+      "configuration": "configs/openai.json",
+      "documentation": "docs/openai.md"
+    }
+  ]
+}

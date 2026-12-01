@@ -1,4 +1,4 @@
-# Babelii Commerce MCP
+# Babelii MCP
 
 Connect your AI agent to Babelii, an Indonesian PPOB and commerce platform operated by PT Data Infra Ekselen under the Diofis Enterprise brand.
 
@@ -6,7 +6,21 @@ Search for mobile credit (pulsa), data packages, PLN electricity tokens, e-walle
 
 [Connection guide](https://babelii.diofis.net/en/ai) · [Bahasa Indonesia](README.id.md) · [Hermes plugin](https://github.com/diofis-enterprise/babelii-hermes)
 
-## Connect
+## Choose an endpoint
+
+| Endpoint | Authentication | Use it for |
+| --- | --- | --- |
+| [Babelii Commerce](docs/commerce.md) | No sign-in | Public product search, marketplace browsing, purchase preparation and confirmed ordering. Guest orders use a payment link. |
+| [Babelii Account](docs/account.md) | OAuth | Commerce tools plus authorized account operations. OAuth consent controls account access, payment authority and spending limits. |
+| [Babelii Support](docs/support.md) | No sign-in | Official help, product advice, order lookup and support tickets. |
+| [Babelii Marketplace & Help for Claude](docs/claude.md) | No sign-in | Physical-goods discovery, approved help, order status and support tickets for the Claude connector. |
+| [Babelii Marketplace & Help for ChatGPT](docs/openai.md) | No sign-in | Physical-goods discovery, approved help, order status and support tickets for the ChatGPT connector. |
+
+The endpoint inventory is in **endpoints.json**. Each endpoint has its own configuration under **configs/** and a guide under **docs/**. The default **mcp.json**, **server.json**, and **lhm.plugin.json** continue to describe Commerce, the existing LobeHub listing.
+
+The [Hermes repository](https://github.com/diofis-enterprise/babelii-hermes) bundles a Hermes-specific plugin and skills. This repository documents the shared Babelii services for remote MCP clients. The public [buying skill](https://babelii.diofis.net/en/ai/skill.md) provides workflow instructions.
+
+## Connect to Commerce
 
 Babelii Commerce is a hosted MCP service. Use **Streamable HTTP** with this endpoint:
 

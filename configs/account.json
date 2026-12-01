@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "babelii-account": {
+      "type": "http",
+      "url": "https://babelii.diofis.net/mcp/account/"
+    }
+  }
+}
