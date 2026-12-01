@@ -20,7 +20,7 @@ Inventaris endpoint ada di **endpoints.json**, dengan konfigurasi per endpoint d
 
 Repo [babelii-hermes](https://github.com/diofis-enterprise/babelii-hermes) menyediakan plugin dan skill khusus Hermes. Repo ini mendokumentasikan layanan Babelii untuk klien MCP umum. [Skill pembelian publik](https://babelii.diofis.net/ai/skill.md) menjelaskan alur penggunaan.
 
-LobeHub mengizinkan satu listing per repo. Listing kami bernama **Babelii MCP** dengan endpoint bawaan Commerce. Untuk Account atau Support, gunakan konfigurasi endpoint di atas. Manifest di **listings/account/** dan **listings/support/** mendokumentasikan profil endpoint untuk pengajuan mendatang; keduanya belum memiliki listing terpisah. Penemuan alat Account mengikuti otorisasi OAuth pelanggan.
+LobeHub mengikat setiap listing ke repo terpisah. [Babelii MCP](https://lobehub.com/mcp/diofis-enterprise-babelii-mcp) memakai Commerce dan terikat ke repo ini. [Babelii Support](https://lobehub.com/mcp/diofis-enterprise-babelii-support) memakai Support dan terikat ke [repo khusus metadata](https://github.com/diofis-enterprise/babelii-support). Manifest sumber Support tetap ada di listings/support/. Untuk Account, gunakan konfigurasi manual di atas dan login OAuth.
 
 ## Sambungkan dari terminal
 

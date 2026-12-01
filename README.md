@@ -20,7 +20,7 @@ The endpoint inventory is in **endpoints.json**. Each endpoint has its own confi
 
 The [Hermes repository](https://github.com/diofis-enterprise/babelii-hermes) bundles a Hermes-specific plugin and skills. This repository documents the shared Babelii services for remote MCP clients. The public [buying skill](https://babelii.diofis.net/en/ai/skill.md) provides workflow instructions.
 
-LobeHub permits one listing per repository. Our listing is **Babelii MCP** and defaults to the Commerce endpoint. For Account or Support, use the endpoint configuration above. The manifests in **listings/account/** and **listings/support/** document those endpoint profiles for future submissions; they are not separate published listings. Account tool discovery requires the customer’s OAuth authorization.
+LobeHub binds each listing to a separate repository. [Babelii MCP](https://lobehub.com/mcp/diofis-enterprise-babelii-mcp) uses Commerce and is bound to this repository. [Babelii Support](https://lobehub.com/mcp/diofis-enterprise-babelii-support) uses Support and is bound to the [dedicated metadata repository](https://github.com/diofis-enterprise/babelii-support). The source Support manifest stays in listings/support/. Use the manual configuration above for Account with OAuth.
 
 ## Connect to Commerce
 
