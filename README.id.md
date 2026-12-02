@@ -16,11 +16,11 @@ Hubungkan agen AI untuk mencari pulsa, paket data, token PLN, isi saldo dompet d
 | [Babelii Marketplace & Help for Claude](docs/claude.md) | Tanpa login | Pencarian barang fisik, artikel bantuan, status pesanan, dan tiket untuk konektor Claude. |
 | [Babelii Marketplace & Help for ChatGPT](docs/openai.md) | Tanpa login | Pencarian barang fisik, artikel bantuan, status pesanan, dan tiket untuk konektor ChatGPT. |
 
-Inventaris endpoint ada di **endpoints.json**, dengan konfigurasi per endpoint di **configs/** dan panduan di **docs/**. File default **mcp.json**, **server.json**, dan **lhm.plugin.json** menjelaskan Commerce yang sudah terdaftar di LobeHub.
+Inventaris endpoint ada di **endpoints.json**, dengan konfigurasi per endpoint di **configs/** dan panduan di **docs/**. File default **mcp.json** dan **server.json** menjelaskan Commerce. Manifest LobeHub **lhm.plugin.json** memakai endpoint publik gabungan.
 
 Repo [babelii-hermes](https://github.com/diofis-enterprise/babelii-hermes) menyediakan plugin dan skill khusus Hermes. Repo ini mendokumentasikan layanan Babelii untuk klien MCP umum. [Skill pembelian publik](https://babelii.diofis.net/ai/skill.md) menjelaskan alur penggunaan.
 
-Tombol Install di [Babelii MCP](https://lobehub.com/mcp/diofis-enterprise-babelii-mcp) memasang Commerce untuk belanja tamu dan tiket. Tambahkan Support secara manual untuk artikel bantuan dan status pesanan, atau Account untuk akses akun lewat OAuth. Ketiga koneksi dijelaskan di [panduan LobeHub](https://babelii.diofis.net/ai/lobehub).
+Tombol Install di [Babelii MCP](https://lobehub.com/mcp/diofis-enterprise-babelii-mcp) menyambungkan pencarian produk, belanja tamu, pemeriksaan pesanan, dan artikel bantuan resmi. Tambahkan Babelii Account secara terpisah melalui OAuth untuk mengakses akun.
 
 ## Sambungkan dari terminal
 
@@ -43,9 +43,11 @@ Gemini CLI:
 
 [Panduan lengkap LobeHub](https://babelii.diofis.net/ai/lobehub).
 
-Di LobeHub, tambahkan koneksi MCP jarak jauh menggunakan alamat berikut:
+Untuk memasang konektor LobeHub secara manual, gunakan alamat Streamable HTTP berikut.
 
-    https://babelii.diofis.net/mcp/commerce/
+    https://babelii.diofis.net/mcp
+
+Panduan LobeHub juga menjelaskan pemasangan konektor khusus Support dan cara memberi izin ke konektor Account.
 
 Untuk Hermes, gunakan [plugin Babelii yang sudah tersedia](https://github.com/diofis-enterprise/babelii-hermes).
 

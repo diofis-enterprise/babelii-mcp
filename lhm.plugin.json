@@ -1,8 +1,8 @@
 {
   "author": "Diofis Enterprise",
   "authorUrl": "https://diofis.net",
-  "cloudEndpoint": "https://babelii.diofis.net/mcp/commerce/",
-  "description": "Install Commerce for Indonesian PPOB, guest purchases and tickets. See the setup guide to add Support for help and order lookup, or Account with OAuth.",
+  "cloudEndpoint": "https://babelii.diofis.net/mcp",
+  "description": "Search and shop for Indonesian digital products, find official help, track orders, and manage support tickets in one connection. Add Babelii Account separately for OAuth account access.",
   "homepage": "https://babelii.diofis.net/en/ai/lobehub",
   "identifier": "diofis-enterprise-babelii-mcp",
   "name": "Babelii MCP",
@@ -418,9 +418,39 @@
       }
     },
     {
+      "name": "search_help",
+      "title": "Cari artikel bantuan",
+      "description": "Retrieve approved help articles about how Babelii works (ordering, payment by link, tracking, limits, policies). Answer only from the returned references; if none fit, say so and offer a ticket. Never use them as a current price, balance or order status.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "title": "Query",
+            "type": "string"
+          }
+        },
+        "required": [
+          "query"
+        ],
+        "title": "search_helpArguments"
+      },
+      "outputSchema": {
+        "type": "object",
+        "additionalProperties": true,
+        "title": "search_helpDictOutput"
+      },
+      "annotations": {
+        "title": "Cari artikel bantuan",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "prepare_purchase",
       "title": "Siapkan pesanan (belum dibayar)",
-      "description": "Prepare an expiring, actor-bound intent without placing an order or debiting money. For products that need an inquiry this call runs the inquiry itself (no separate inquire_purchase needed). For identities WITHOUT an account (anonymous agents) buyer_name is REQUIRED; buyer_phone and buyer_email are optional and must never be demanded from the user. An account-bound identity buys as its account and needs none of them. An anonymous order is paid through the payment link returned by execute_purchase: give that link to the buyer and tell them fulfilment starts after payment. Show the returned destination, customer name (if any), product and amount to the user. Products with open_denom need amount (nominal typed by the buyer, min 1000); products with needs_inquiry need the inquiry_id returned by inquire_purchase for the same destination and amount. Fixed-price products in some groups return their native checkout form. The result carries a policy block: how long the intent is valid (expires_at, about 5 minutes), how many renewals remain, and the per-order and hourly limits of this identity. An order refused for a limit is final: do not split it, retry it or look for a way around it; tell the buyer plainly.",
+      "description": "Prepare an expiring, actor-bound intent without placing an order or debiting money. For products that need an inquiry this call runs the inquiry itself (no separate inquire_purchase needed). For identities WITHOUT an account (anonymous agents) buyer_name is REQUIRED; buyer_phone and buyer_email are optional and must never be demanded from the user. An account-bound identity buys as its account and needs none of them. For an anonymous order follow the prepared payment method: usually a payment link, or an available cash or coin method chosen by the buyer. Give payment_url when returned; never assume payment or fulfilment. Show the returned destination, customer name (if any), product and amount to the user. Products with open_denom need amount (nominal typed by the buyer, min 1000); products with needs_inquiry need the inquiry_id returned by inquire_purchase for the same destination and amount. Fixed-price products in some groups return their native checkout form. The result carries a policy block: how long the intent is valid (expires_at, about 5 minutes), how many renewals remain, and the per-order and hourly limits of this identity. An order refused for a limit is final: do not split it, retry it or look for a way around it; tell the buyer plainly.",
       "inputSchema": {
         "type": "object",
         "properties": {
@@ -942,7 +972,7 @@
     {
       "locale": "en-US",
       "name": "Babelii MCP",
-      "description": "Install Commerce for Indonesian PPOB, guest purchases and tickets. See the setup guide to add Support for help and order lookup, or Account with OAuth.",
+      "description": "Search and shop for Indonesian digital products, find official help, track orders, and manage support tickets in one connection. Add Babelii Account separately for OAuth account access.",
       "tags": [
         "mcp",
         "indonesia",
@@ -956,7 +986,7 @@
     {
       "locale": "id-ID",
       "name": "Babelii MCP",
-      "description": "Pasang Commerce untuk PPOB Indonesia, belanja tamu dan tiket. Lihat panduan untuk menambahkan Support atau Account dengan OAuth sebagai koneksi terpisah.",
+      "description": "Cari dan beli produk digital Indonesia, baca bantuan resmi, lacak pesanan, dan urus tiket dalam satu koneksi. Tambahkan Babelii Account secara terpisah untuk akses akun lewat OAuth.",
       "tags": [
         "mcp",
         "indonesia",
