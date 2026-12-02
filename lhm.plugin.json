@@ -2,8 +2,8 @@
   "author": "Diofis Enterprise",
   "authorUrl": "https://diofis.net",
   "cloudEndpoint": "https://babelii.diofis.net/mcp/commerce/",
-  "description": "Babelii MCP connects AI agents to Indonesian commerce and customer support. Default connection: Commerce for guest purchases. Choose Account with OAuth for balance and account access, or Support for help and order status, using the linked endpoint guides.",
-  "homepage": "https://github.com/diofis-enterprise/babelii-mcp#choose-an-endpoint",
+  "description": "Install Commerce for Indonesian PPOB, guest purchases and tickets. See the setup guide to add Support for help and order lookup, or Account with OAuth.",
+  "homepage": "https://babelii.diofis.net/en/ai/lobehub",
   "identifier": "diofis-enterprise-babelii-mcp",
   "name": "Babelii MCP",
   "prompts": [
@@ -942,7 +942,7 @@
     {
       "locale": "en-US",
       "name": "Babelii MCP",
-      "description": "Babelii MCP connects AI agents to Indonesian commerce and customer support. Default connection: Commerce for guest purchases. Choose Account with OAuth for balance and account access, or Support for help and order status, using the linked endpoint guides.",
+      "description": "Install Commerce for Indonesian PPOB, guest purchases and tickets. See the setup guide to add Support for help and order lookup, or Account with OAuth.",
       "tags": [
         "mcp",
         "indonesia",
@@ -956,7 +956,7 @@
     {
       "locale": "id-ID",
       "name": "Babelii MCP",
-      "description": "Integrasi MCP Babelii untuk perdagangan dan layanan pelanggan Indonesia. Koneksi bawaan: Commerce untuk pembeli tamu. Pilih Account dengan OAuth untuk saldo dan akses akun, atau Support untuk bantuan dan status pesanan melalui panduan endpoint.",
+      "description": "Pasang Commerce untuk PPOB Indonesia, belanja tamu dan tiket. Lihat panduan untuk menambahkan Support atau Account dengan OAuth sebagai koneksi terpisah.",
       "tags": [
         "mcp",
         "indonesia",
