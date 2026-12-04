@@ -11,7 +11,7 @@ Search for mobile credit (pulsa), data packages, PLN electricity tokens, e-walle
 | Endpoint | Authentication | Use it for |
 | --- | --- | --- |
 | [Babelii Commerce](docs/commerce.md) | No sign-in | Public product search, marketplace browsing, purchase preparation and confirmed ordering. Guest orders use a payment link. |
-| [Babelii Account](docs/account.md) | OAuth | Commerce tools plus authorized account operations. OAuth consent controls account access, payment authority and spending limits. |
+| [Babelii Account](docs/account.md) | OAuth 2.1 + PKCE S256; personal Bearer token alternative | Commerce tools plus authorized account operations, separate scopes, owner-controlled spending limits and revocable access. |
 | [Babelii Support](docs/support.md) | No sign-in | Official help, product advice, order lookup and support tickets. |
 | [Babelii Marketplace & Help for Claude](docs/claude.md) | No sign-in | Physical-goods discovery, approved help, order status and support tickets for the Claude connector. |
 | [Babelii Marketplace & Help for ChatGPT](docs/openai.md) | No sign-in | Physical-goods discovery, approved help, order status and support tickets for the ChatGPT connector. |
@@ -120,7 +120,9 @@ Customers who want their agent to use their Babelii balance or read authorized a
 
     https://babelii.diofis.net/mcp/account/
 
-Review requested permissions and limits on the consent page. Account orders follow the payment method shown in the confirmed summary. The default listing and configuration in this repository connect to the public Commerce endpoint.
+Account supports OAuth 2.1 authorization code with PKCE S256, DCR and client ID metadata documents. Review the separate permissions and spending limits on the consent page; owners can manage and revoke connections. A personal Bearer token is an alternative for clients without OAuth. Account orders follow the payment method shown in the confirmed summary, subject to enabled execution and permission. The default listing and configuration remain public Commerce, and LobeHub uses the combined public endpoint.
+
+[Authentication, permissions and spending controls](docs/account.md#authentication-permissions-and-spending-controls) · [OAuth protected resource metadata](https://babelii.diofis.net/.well-known/oauth-protected-resource/mcp/account)
 
 [Account connection guide](https://babelii.diofis.net/en/ai#account)
 
