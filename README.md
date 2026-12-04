@@ -82,6 +82,8 @@ For a simple connection test:
 
 A working connection returns catalogue results from the tool. Prices, availability and purchase limits follow the live service.
 
+[Developer acceptance guide](docs/developer-acceptance.md): read-only onboarding, capability discovery and synthetic transaction/recovery scenarios. Not a hosted sandbox or proof of live execution.
+
 ## Buying through an agent
 
 1. Search for a product and choose an offer.
