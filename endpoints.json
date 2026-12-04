@@ -18,7 +18,7 @@
       "url": "https://babelii.diofis.net/mcp/account/",
       "transport": "streamable-http",
       "authentication": "oauth",
-      "description": "Commerce tools plus authorized account operations. OAuth consent controls account access, payment authority and spending limits.",
+      "description": "OAuth 2.1 authorization code with PKCE S256; authorized account operations, granular scopes, owner-controlled spending limits and revocable access. Personal Bearer token alternative.",
       "configuration": "configs/account.json",
       "documentation": "docs/account.md",
       "protectedResourceMetadata": "https://babelii.diofis.net/.well-known/oauth-protected-resource/mcp/account"

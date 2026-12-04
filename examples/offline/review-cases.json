@@ -1,0 +1,164 @@
+{
+  "format": "babelii-client-review-examples-v1",
+  "notice": "Synthetic normalized observations for client decision examples; not live MCP response schemas, backend policy, or transaction tests.",
+  "cases": [
+    {
+      "id": "catalogue-only",
+      "observation": {
+        "phase": "discovery",
+        "canOrder": false
+      },
+      "expected": "browse_only"
+    },
+    {
+      "id": "no-order-scope",
+      "observation": {
+        "phase": "prepared",
+        "canOrder": false,
+        "executionEnabled": true
+      },
+      "expected": "stop_no_permission"
+    },
+    {
+      "id": "execution-disabled",
+      "observation": {
+        "phase": "prepared",
+        "canOrder": true,
+        "executionEnabled": false
+      },
+      "expected": "stop_no_permission"
+    },
+    {
+      "id": "quote-expired",
+      "observation": {
+        "phase": "prepared",
+        "canOrder": true,
+        "executionEnabled": true,
+        "quoteCurrent": false
+      },
+      "expected": "review_current_quote"
+    },
+    {
+      "id": "unknown-fee",
+      "observation": {
+        "phase": "prepared",
+        "canOrder": true,
+        "executionEnabled": true,
+        "quoteCurrent": true,
+        "totalKnown": false
+      },
+      "expected": "review_final_total"
+    },
+    {
+      "id": "approval-missing",
+      "observation": {
+        "phase": "prepared",
+        "canOrder": true,
+        "executionEnabled": true,
+        "quoteCurrent": true,
+        "totalKnown": true,
+        "approved": false
+      },
+      "expected": "request_confirmation"
+    },
+    {
+      "id": "payment-changed",
+      "observation": {
+        "phase": "prepared",
+        "canOrder": true,
+        "executionEnabled": true,
+        "quoteCurrent": true,
+        "totalKnown": true,
+        "approved": true,
+        "paymentUnchanged": false
+      },
+      "expected": "request_confirmation"
+    },
+    {
+      "id": "all-review-conditions",
+      "observation": {
+        "phase": "prepared",
+        "canOrder": true,
+        "executionEnabled": true,
+        "quoteCurrent": true,
+        "totalKnown": true,
+        "approved": true,
+        "paymentUnchanged": true
+      },
+      "expected": "ready_for_authorized_review"
+    },
+    {
+      "id": "execution-timeout",
+      "observation": {
+        "phase": "execution_unknown",
+        "originalReference": true
+      },
+      "expected": "inspect_original"
+    },
+    {
+      "id": "reference-lost",
+      "observation": {
+        "phase": "execution_unknown",
+        "originalReference": false
+      },
+      "expected": "contact_support"
+    },
+    {
+      "id": "recorded-order",
+      "observation": {
+        "phase": "order_recorded",
+        "originalReference": true
+      },
+      "expected": "inspect_original"
+    },
+    {
+      "id": "payment-settled",
+      "observation": {
+        "phase": "payment_settled",
+        "originalReference": true
+      },
+      "expected": "inspect_original"
+    },
+    {
+      "id": "fulfillment-failed",
+      "observation": {
+        "phase": "fulfillment_failed",
+        "originalReference": true
+      },
+      "expected": "inspect_original"
+    },
+    {
+      "id": "fulfilled",
+      "observation": {
+        "phase": "fulfilled"
+      },
+      "expected": "show_recorded_result"
+    },
+    {
+      "id": "refunded",
+      "observation": {
+        "phase": "refunded"
+      },
+      "expected": "show_recorded_result"
+    },
+    {
+      "id": "incomplete-observation",
+      "observation": {
+        "phase": "prepared",
+        "canOrder": true,
+        "executionEnabled": true,
+        "quoteCurrent": true,
+        "totalKnown": true,
+        "approved": true
+      },
+      "expected": "request_confirmation"
+    },
+    {
+      "id": "unknown-phase",
+      "observation": {
+        "phase": "unrecognized"
+      },
+      "expected": "stop_unknown"
+    }
+  ]
+}
