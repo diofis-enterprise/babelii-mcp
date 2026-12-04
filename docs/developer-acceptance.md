@@ -12,6 +12,23 @@ This extends the [Account guide](account.md) and [Commerce guide](commerce.md). 
 
 Account discovery starts at the [protected resource metadata](https://babelii.diofis.net/.well-known/oauth-protected-resource/mcp/account) and [authorization server metadata](https://babelii.diofis.net/.well-known/oauth-authorization-server). The existing code supports OAuth 2.1 authorization code with PKCE S256 and separate scopes. Consent, owner-defined limits and revocation are independent of a successful connection. For an OAuth client, registration and token operations are not read-only checks.
 
+## Which evidence answers which question?
+
+Use the existing service references instead of copying capability flags into a client-side manifest.
+
+| Question | Authoritative reference for that question |
+| --- | --- |
+| Which MCP connection should I choose? | [AI Catalog](https://babelii.diofis.net/.well-known/ai-catalog.json), its separate Server Cards and [connection guide](https://babelii.diofis.net/en/ai). |
+| How does Account authorization start? | [Protected resource metadata](https://babelii.diofis.net/.well-known/oauth-protected-resource/mcp/account) and [authorization server metadata](https://babelii.diofis.net/.well-known/oauth-authorization-server). Public Commerce and Support do not require Account login. |
+| Which backend operations and scopes exist? | [Backend capability manifest](https://babelii.diofis.net/commerce/capabilities). Backend operation names and scopes are not automatically public MCP tools or OAuth permissions. |
+| What can my agent use right now? | Active connection's MCP tools/list, discover_babelii when exposed, actual authorized operation responses and backend policy. A static manifest does not grant access. |
+| What must the buyer review? | Current prepared quote, payment options, expiry and [purchase instructions](https://babelii.diofis.net/en/ai/skill.md). |
+| Who operates Babelii, and how do I get help? | [Diofis Enterprise's Babelii profile](https://diofis.net/en/babelii), [Babelii privacy policy](https://babelii.diofis.net/en/privacy-policy), [terms](https://babelii.diofis.net/en/terms-of-service) and [official contact](https://babelii.diofis.net/en/contact). |
+
+The corporate profile explains the product and operator; it is not an execution contract. The repository describes integration; it is not proof of deployment or permission. Review the original references and actual connection before using any operation.
+
+Bahasa Indonesia: [profil Babelii](https://diofis.net/babelii), [panduan AI](https://babelii.diofis.net/ai), [privasi](https://babelii.diofis.net/privacy-policy), [syarat layanan](https://babelii.diofis.net/terms-of-service), dan [kontak](https://babelii.diofis.net/contact).
+
 ## Offline Python and JavaScript client examples
 
 The [offline examples](../examples/offline/) share 17 synthetic review cases. They demonstrate how a client can present the next safe review step when a quote expires, access is missing, a payment method changes, or a transaction outcome is uncertain.
