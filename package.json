@@ -6,7 +6,7 @@
   "homepage": "https://babelii.diofis.net/en/ai",
   "repository": {
     "type": "git",
-    "url": "https://github.com/diofis-enterprise/babelii-mcp.git"
+    "url": "https://github.com/diofis-enterprise/babelii.git"
   },
   "author": {
     "name": "Diofis Enterprise",

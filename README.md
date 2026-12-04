@@ -1,4 +1,4 @@
-# Babelii MCP
+# Babelii
 
 Connect your AI agent to Babelii, an Indonesian PPOB and commerce platform operated by PT Data Infra Ekselen under the Diofis Enterprise brand.
 

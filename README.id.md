@@ -1,4 +1,4 @@
-# Babelii MCP
+# Babelii
 
 Babelii adalah platform PPOB dan perdagangan Indonesia yang dikelola PT Data Infra Ekselen dengan nama dagang Diofis Enterprise.
 

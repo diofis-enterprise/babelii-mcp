@@ -7,7 +7,7 @@ Babelii is an Indonesian PPOB and commerce platform operated by PT Data Infra Ek
 ## Install
 
 ```sh
-gemini extensions install https://github.com/diofis-enterprise/babelii-mcp
+gemini extensions install https://github.com/diofis-enterprise/babelii
 gemini extensions list
 ```
 
