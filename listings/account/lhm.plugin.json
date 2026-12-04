@@ -1,13 +1,13 @@
 {
   "author": "Diofis Enterprise",
   "authorUrl": "https://diofis.net",
-  "icon": "https://raw.githubusercontent.com/diofis-enterprise/babelii/main/assets/babelii.png",
+  "icon": "https://raw.githubusercontent.com/diofis-enterprise/babelii-mcp/main/assets/babelii.png",
   "category": "business",
   "identifier": "diofis-enterprise-babelii-account",
   "name": "Babelii Account",
   "version": "1.7.0",
   "cloudEndpoint": "https://babelii.diofis.net/mcp/account/",
-  "homepage": "https://github.com/diofis-enterprise/babelii/blob/main/docs/account.md",
+  "homepage": "https://github.com/diofis-enterprise/babelii-mcp/blob/main/docs/account.md",
   "description": "Connect your own Babelii account with OAuth to search products, place approved orders using your balance, and access account information within the permissions you grant.",
   "tags": [
     "mcp",

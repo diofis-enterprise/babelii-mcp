@@ -4,7 +4,7 @@
   "cloudEndpoint": "https://babelii.diofis.net/mcp",
   "description": "Search and shop for Indonesian digital products, find official help, track orders, and manage support tickets in one connection. Add Babelii Account separately for OAuth account access.",
   "homepage": "https://babelii.diofis.net/en/ai/lobehub",
-  "identifier": "diofis-enterprise-babelii",
+  "identifier": "diofis-enterprise-babelii-mcp",
   "name": "Babelii",
   "prompts": [
     {
@@ -966,7 +966,7 @@
     }
   ],
   "version": "1.7.0",
-  "icon": "https://raw.githubusercontent.com/diofis-enterprise/babelii/main/assets/babelii.png",
+  "icon": "https://raw.githubusercontent.com/diofis-enterprise/babelii-mcp/main/assets/babelii.png",
   "category": "business",
   "localizations": [
     {

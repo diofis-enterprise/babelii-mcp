@@ -1,13 +1,13 @@
 {
   "author": "Diofis Enterprise",
   "authorUrl": "https://diofis.net",
-  "icon": "https://raw.githubusercontent.com/diofis-enterprise/babelii/main/assets/babelii.png",
+  "icon": "https://raw.githubusercontent.com/diofis-enterprise/babelii-mcp/main/assets/babelii.png",
   "category": "business",
   "identifier": "diofis-enterprise-babelii-support",
   "name": "Babelii Support",
   "version": "1.7.0",
   "cloudEndpoint": "https://babelii.diofis.net/mcp/support/",
-  "homepage": "https://github.com/diofis-enterprise/babelii/blob/main/docs/support.md",
+  "homepage": "https://github.com/diofis-enterprise/babelii-mcp/blob/main/docs/support.md",
   "description": "Find approved Babelii help articles, check order status, get product advice, and open or follow support tickets. No Babelii sign-in required.",
   "tags": [
     "mcp",
