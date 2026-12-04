@@ -59,6 +59,8 @@ Buka sesi baru setelah konektor ditambahkan, lalu minta:
 
 Agen yang terhubung menampilkan hasil katalog dari alat. Harga dan ketersediaan mengikuti layanan saat pencarian.
 
+[Panduan acceptance developer](docs/developer-acceptance.md): discovery baca saja, manifest kapabilitas dan skenario transaksi sintetis. Bukan sandbox publik atau bukti eksekusi aktif.
+
 ## Alur pembelian
 
 Agen mencari produk, lalu menyiapkan ringkasan berisi produk, nomor tujuan, harga, metode bayar, dan ketentuan yang berlaku. Periksa ringkasan itu sebelum menyetujui pesanan. Pembeli tamu menyelesaikan pembayaran lewat tautan Babelii dan mengikuti hasilnya melalui tautan pelacakan.
