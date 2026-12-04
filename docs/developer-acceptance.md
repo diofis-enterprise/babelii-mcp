@@ -12,6 +12,21 @@ This extends the [Account guide](account.md) and [Commerce guide](commerce.md). 
 
 Account discovery starts at the [protected resource metadata](https://babelii.diofis.net/.well-known/oauth-protected-resource/mcp/account) and [authorization server metadata](https://babelii.diofis.net/.well-known/oauth-authorization-server). The existing code supports OAuth 2.1 authorization code with PKCE S256 and separate scopes. Consent, owner-defined limits and revocation are independent of a successful connection. For an OAuth client, registration and token operations are not read-only checks.
 
+## Offline Python and JavaScript client examples
+
+The [offline examples](../examples/offline/) share 17 synthetic review cases. They demonstrate how a client can present the next safe review step when a quote expires, access is missing, a payment method changes, or a transaction outcome is uncertain.
+
+From the root of a reviewed checkout:
+
+```sh
+python3 examples/offline/review.py
+node examples/offline/review.mjs
+```
+
+No dependencies beyond the standard runtimes, environment variables, credentials, network calls, provider interactions, or financial writes are needed. Both scripts read the same local JSON and compare their decisions with the expected fixture labels. Exit code 1 indicates at least one mismatch. The observations are normalized illustrative inputs, not Babelii wire schemas, and the labels are client review states, not backend order states. Even the `ready_for_authorized_review` label does not authorize or execute a purchase. Do not copy these examples into an execution path as an authorization engine; the live tools, consent and Laravel backend remain authoritative.
+
+These examples do not establish live interoperability, backend idempotency, payment settlement, or a hosted sandbox. They are authored candidates and must be run by the reviewer before claiming passing results.
+
 ## Transaction acceptance — synthetic scenarios only
 
 The following is a specification for a dedicated, authorized isolated environment with fake catalogue, identities, payment/provider adapters and balances. Do not execute these scenarios against the hosted Babelii service. A public transaction sandbox has not been established by this document.
