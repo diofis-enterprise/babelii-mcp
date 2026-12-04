@@ -1,0 +1,15 @@
+{
+  "name": "babelii-mcp",
+  "version": "1.0.0",
+  "description": "Indonesian PPOB and AI commerce: pulsa, paket data, PLN electricity tokens, e-wallet top-ups, bill payments, marketplace and customer support.",
+  "mcpServers": {
+    "babelii-commerce": {
+      "httpUrl": "https://babelii.diofis.net/mcp/commerce/",
+      "trust": false
+    },
+    "babelii-support": {
+      "httpUrl": "https://babelii.diofis.net/mcp/support/",
+      "trust": false
+    }
+  }
+}
