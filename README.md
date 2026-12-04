@@ -20,7 +20,7 @@ The endpoint inventory is in **endpoints.json**. Each endpoint has its own confi
 
 The [Hermes repository](https://github.com/diofis-enterprise/babelii-hermes) bundles a Hermes-specific plugin and skills. This repository documents the shared Babelii services for remote MCP clients. The public [buying skill](https://babelii.diofis.net/en/ai/skill.md) provides workflow instructions.
 
-Install [Babelii MCP](https://lobehub.com/mcp/diofis-enterprise-babelii-mcp) to browse the catalogue, shop as a guest, check orders, and search official help in one connection. Add Babelii Account separately through OAuth for account access.
+Install [Babelii](https://lobehub.com/mcp/diofis-enterprise-babelii-mcp) to browse the catalogue, shop as a guest, check orders, and search official help in one connection. Add Babelii Account separately through OAuth for account access.
 
 ## Connect to Commerce
 
@@ -49,7 +49,7 @@ The public endpoint accepts connections without a Babelii account or API key. It
 
 [Complete LobeHub setup guide](https://babelii.diofis.net/en/ai/lobehub)
 
-Install **Babelii MCP** or use its public Streamable HTTP address to connect manually.
+Install **Babelii** or use its public Streamable HTTP address to connect manually.
 
     https://babelii.diofis.net/mcp
 

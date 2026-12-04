@@ -20,7 +20,7 @@ Inventaris endpoint ada di **endpoints.json**, dengan konfigurasi per endpoint d
 
 Repo [babelii-hermes](https://github.com/diofis-enterprise/babelii-hermes) menyediakan plugin dan skill khusus Hermes. Repo ini mendokumentasikan layanan Babelii untuk klien MCP umum. [Skill pembelian publik](https://babelii.diofis.net/ai/skill.md) menjelaskan alur penggunaan.
 
-Tombol Install di [Babelii MCP](https://lobehub.com/mcp/diofis-enterprise-babelii-mcp) menyambungkan pencarian produk, belanja tamu, pemeriksaan pesanan, dan artikel bantuan resmi. Tambahkan Babelii Account secara terpisah melalui OAuth untuk mengakses akun.
+Tombol Install di [Babelii](https://lobehub.com/mcp/diofis-enterprise-babelii-mcp) menyambungkan pencarian produk, belanja tamu, pemeriksaan pesanan, dan artikel bantuan resmi. Tambahkan Babelii Account secara terpisah melalui OAuth untuk mengakses akun.
 
 ## Sambungkan dari terminal
 

@@ -5,7 +5,7 @@
   "description": "Search and shop for Indonesian digital products, find official help, track orders, and manage support tickets in one connection. Add Babelii Account separately for OAuth account access.",
   "homepage": "https://babelii.diofis.net/en/ai/lobehub",
   "identifier": "diofis-enterprise-babelii-mcp",
-  "name": "Babelii MCP",
+  "name": "Babelii",
   "prompts": [
     {
       "name": "cari_barang",
@@ -971,7 +971,7 @@
   "localizations": [
     {
       "locale": "en-US",
-      "name": "Babelii MCP",
+      "name": "Babelii",
       "description": "Search and shop for Indonesian digital products, find official help, track orders, and manage support tickets in one connection. Add Babelii Account separately for OAuth account access.",
       "tags": [
         "mcp",
@@ -985,7 +985,7 @@
     },
     {
       "locale": "id-ID",
-      "name": "Babelii MCP",
+      "name": "Babelii",
       "description": "Cari dan beli produk digital Indonesia, baca bantuan resmi, lacak pesanan, dan urus tiket dalam satu koneksi. Tambahkan Babelii Account secara terpisah untuk akses akun lewat OAuth.",
       "tags": [
         "mcp",
