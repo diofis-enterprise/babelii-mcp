@@ -6,54 +6,32 @@ Search for mobile credit (pulsa), data packages, PLN electricity tokens, e-walle
 
 [Connection guide](https://babelii.diofis.net/en/ai) · [Bahasa Indonesia](README.id.md) · [Hermes plugin](https://github.com/diofis-enterprise/babelii-hermes)
 
-## Choose an endpoint
+## Start with Babelii
 
-| Endpoint | Authentication | Use it for |
-| --- | --- | --- |
-| [Babelii Commerce](docs/commerce.md) | No sign-in | Public product search, marketplace browsing, purchase preparation and confirmed ordering. Guest orders use a payment link. |
-| [Babelii Account](docs/account.md) | OAuth 2.1 + PKCE S256; personal Bearer token alternative | Commerce tools plus authorized account operations, separate scopes, owner-controlled spending limits and revocable access. |
-| [Babelii Support](docs/support.md) | No sign-in | Official help, product advice, order lookup and support tickets. |
-| [Babelii Marketplace & Help for Claude](docs/claude.md) | No sign-in | Physical-goods discovery, approved help, order status and support tickets for the Claude connector. |
-| [Babelii Marketplace & Help for ChatGPT](docs/openai.md) | No sign-in | Physical-goods discovery, approved help, order status and support tickets for the ChatGPT connector. |
-
-The endpoint inventory is in **endpoints.json**. Each endpoint has its own configuration under **configs/** and a guide under **docs/**. The default **mcp.json** and **server.json** describe Commerce. The LobeHub manifest **lhm.plugin.json** uses the combined public endpoint.
-
-The [Hermes repository](https://github.com/diofis-enterprise/babelii-hermes) bundles a Hermes-specific plugin and skills. This repository documents the shared Babelii services for remote MCP clients. The public [buying skill](https://babelii.diofis.net/en/ai/skill.md) provides workflow instructions.
-
-Install [Babelii](https://lobehub.com/mcp/diofis-enterprise-babelii-mcp) to browse the catalogue, shop as a guest, check orders, and search official help in one connection. Add Babelii Account separately through OAuth for account access.
-
-## Connect to Commerce
-
-Babelii Commerce is a hosted MCP service. Use **Streamable HTTP** with this endpoint:
-
-    https://babelii.diofis.net/mcp/commerce/
-
-The public endpoint accepts connections without a Babelii account or API key. It works with clients supporting remote MCP over Streamable HTTP.
-
-### Codex CLI
-
-    codex mcp add babelii-commerce --url https://babelii.diofis.net/mcp/commerce/
-    codex mcp list
-
-### Claude Code
-
-    claude mcp add --transport http --scope user babelii-commerce https://babelii.diofis.net/mcp/commerce/
-    claude mcp list
-
-### Gemini CLI
-
-    gemini mcp add --transport http --scope user babelii-commerce https://babelii.diofis.net/mcp/commerce/
-    gemini mcp list
-
-### LobeHub
-
-[Complete LobeHub setup guide](https://babelii.diofis.net/en/ai/lobehub)
-
-Install **Babelii** or use its public Streamable HTTP address to connect manually.
+If your AI client supports custom remote MCP over **Streamable HTTP**, use Babelii's main public endpoint:
 
     https://babelii.diofis.net/mcp
 
-The guide also covers the dedicated Support connector and the separately authorized Account connector.
+One connection covers guest shopping for Indonesian PPOB products, official help articles, order tracking and support tickets. It requires no Babelii account or API key. Guest orders use a Babelii payment link after buyer approval.
+
+In LobeHub, install [Babelii](https://lobehub.com/mcp/diofis-enterprise-babelii-mcp). For manual setup, use the same address. [LobeHub setup guide](https://babelii.diofis.net/en/ai/lobehub).
+
+### Terminal and JSON configuration
+
+**Codex CLI**
+
+    codex mcp add babelii --url https://babelii.diofis.net/mcp
+    codex mcp list
+
+**Claude Code**
+
+    claude mcp add --transport http --scope user babelii https://babelii.diofis.net/mcp
+    claude mcp list
+
+**Gemini CLI**
+
+    gemini mcp add --transport http --scope user babelii https://babelii.diofis.net/mcp
+    gemini mcp list
 
 ### JSON configuration
 
@@ -61,20 +39,34 @@ For clients accepting mcpServers with an explicit HTTP transport:
 
     {
       "mcpServers": {
-        "babelii-commerce": {
+        "babelii": {
           "type": "http",
-          "url": "https://babelii.diofis.net/mcp/commerce/"
+          "url": "https://babelii.diofis.net/mcp"
         }
       }
     }
 
 See the [connection guide](https://babelii.diofis.net/en/ai#cli) for client-specific steps. Hermes users can install the [existing portable plugin](https://github.com/diofis-enterprise/babelii-hermes), which includes the buying workflow.
 
+## Dedicated endpoints
+
+| Endpoint | Authentication | Use it for |
+| --- | --- | --- |
+| [Babelii Commerce](docs/commerce.md) (`/mcp/commerce/`) | No sign-in | Public product search, marketplace browsing, purchase preparation and confirmed ordering. Guest orders use a payment link. |
+| [Babelii Account](docs/account.md) (`/mcp/account/`) | OAuth 2.1 + PKCE S256; personal Bearer token alternative | Commerce tools plus authorized account operations, separate scopes, owner-controlled spending limits and revocable access. |
+| [Babelii Support](docs/support.md) (`/mcp/support/`) | No sign-in | Official help, product advice, order lookup and support tickets. |
+| [Babelii Marketplace & Help for Claude](docs/claude.md) | No sign-in | Physical-goods discovery, approved help, order status and support tickets for the Claude connector. |
+| [Babelii Marketplace & Help for ChatGPT](docs/openai.md) | No sign-in | Physical-goods discovery, approved help, order status and support tickets for the ChatGPT connector. |
+
+The endpoint inventory is in **endpoints.json**. Each endpoint has its own configuration under **configs/** and a guide under **docs/**. The default **mcp.json** and **server.json** describe Commerce. The LobeHub manifest **lhm.plugin.json** uses the combined public endpoint.
+
+The [Hermes repository](https://github.com/diofis-enterprise/babelii-hermes) bundles a Hermes-specific plugin and skills. This repository documents the shared Babelii services for remote MCP clients. The public [buying skill](https://babelii.diofis.net/en/ai/skill.md) provides workflow instructions.
+
 ## Try a catalogue search
 
 Start a new session after adding the connection, check its tools, then ask:
 
-> Use Babelii Commerce to find Telkomsel data packages valid for one week. Show the prices and data allowances, and wait for me to choose.
+> Use Babelii to find Telkomsel data packages valid for one week. Show the prices and data allowances, and wait for me to choose.
 
 For a simple connection test:
 
@@ -105,6 +97,7 @@ The live service currently exposes these public tools:
 | get_product | Read details for a product reference. |
 | search_marketplace | Browse vendor listings. |
 | ask_abel | Ask Babelii's product adviser for help choosing. |
+| search_help | Find official Babelii help articles. |
 | prepare_purchase | Prepare a quote for buyer approval. |
 | inquire_purchase | Look up a bill or recipient when required. |
 | execute_purchase | Place a prepared order after buyer confirmation. |
@@ -122,7 +115,7 @@ Customers who want their agent to use their Babelii balance or read authorized a
 
     https://babelii.diofis.net/mcp/account/
 
-Account supports OAuth 2.1 authorization code with PKCE S256, DCR and client ID metadata documents. Review the separate permissions and spending limits on the consent page; owners can manage and revoke connections. A personal Bearer token is an alternative for clients without OAuth. Account orders follow the payment method shown in the confirmed summary, subject to enabled execution and permission. The default listing and configuration remain public Commerce, and LobeHub uses the combined public endpoint.
+Account supports OAuth 2.1 authorization code with PKCE S256, DCR and client ID metadata documents. Review the separate permissions and spending limits on the consent page; owners can manage and revoke connections. A personal Bearer token is an alternative for clients without OAuth. Account orders follow the payment method shown in the confirmed summary, subject to enabled execution and permission. The LobeHub listing uses the main public endpoint. The MCP Registry entry and the standalone Commerce configuration use the dedicated Commerce endpoint.
 
 [Authentication, permissions and spending controls](docs/account.md#authentication-permissions-and-spending-controls) · [OAuth protected resource metadata](https://babelii.diofis.net/.well-known/oauth-protected-resource/mcp/account)
 

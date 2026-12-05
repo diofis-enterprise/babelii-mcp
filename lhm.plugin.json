@@ -2,7 +2,7 @@
   "author": "Diofis Enterprise",
   "authorUrl": "https://diofis.net",
   "cloudEndpoint": "https://babelii.diofis.net/mcp",
-  "description": "Search and shop for Indonesian digital products, find official help, track orders, and manage support tickets in one connection. Add Babelii Account separately for OAuth account access.",
+  "description": "Connect to Babelii at https://babelii.diofis.net/mcp for Indonesian PPOB shopping, official help, order tracking and tickets without signing in. Add Babelii Account separately for OAuth access.",
   "homepage": "https://babelii.diofis.net/en/ai/lobehub",
   "identifier": "diofis-enterprise-babelii-mcp",
   "name": "Babelii",
@@ -972,7 +972,7 @@
     {
       "locale": "en-US",
       "name": "Babelii",
-      "description": "Search and shop for Indonesian digital products, find official help, track orders, and manage support tickets in one connection. Add Babelii Account separately for OAuth account access.",
+      "description": "Connect to Babelii at https://babelii.diofis.net/mcp for Indonesian PPOB shopping, official help, order tracking and tickets without signing in. Add Babelii Account separately for OAuth access.",
       "tags": [
         "mcp",
         "indonesia",
@@ -986,7 +986,7 @@
     {
       "locale": "id-ID",
       "name": "Babelii",
-      "description": "Cari dan beli produk digital Indonesia, baca bantuan resmi, lacak pesanan, dan urus tiket dalam satu koneksi. Tambahkan Babelii Account secara terpisah untuk akses akun lewat OAuth.",
+      "description": "Mulai dari https://babelii.diofis.net/mcp untuk belanja produk PPOB Indonesia, artikel bantuan, pelacakan pesanan, dan tiket tanpa login. Gunakan Babelii Account untuk akses akun melalui OAuth.",
       "tags": [
         "mcp",
         "indonesia",
