@@ -42,6 +42,10 @@ node examples/offline/review.mjs
 
 No dependencies beyond the standard runtimes, environment variables, credentials, network calls, provider interactions, or financial writes are needed. Both scripts read the same local JSON and compare their decisions with the expected fixture labels. Exit code 1 indicates at least one mismatch. The observations are normalized illustrative inputs, not Babelii wire schemas, and the labels are client review states, not backend order states. Even the `ready_for_authorized_review` label does not authorize or execute a purchase. Do not copy these examples into an execution path as an authorization engine; the live tools, consent and Laravel backend remain authoritative.
 
+### Record reproducible offline evidence
+
+Record the exact checkout revision (`git rev-parse HEAD`), the Python and Node.js versions, and each command's exit status when reviewing the offline examples. Record whether the checkout contains local changes; a commit SHA alone does not identify an uncommitted fixture edit. Keep failures or unavailable runtimes visible rather than reporting them as passing checks. Do not include credentials, recipient details or live transaction data in an acceptance report.
+
 These examples do not establish live interoperability, backend idempotency, payment settlement, or a hosted sandbox. They are authored candidates and must be run by the reviewer before claiming passing results.
 
 ## Transaction acceptance — synthetic scenarios only
