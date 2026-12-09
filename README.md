@@ -6,6 +6,10 @@ Search for mobile credit (pulsa), data packages, PLN electricity tokens, e-walle
 
 [Connection guide](https://babelii.diofis.net/en/ai) · [Bahasa Indonesia](README.id.md) · [Hermes plugin](https://github.com/diofis-enterprise/babelii-hermes)
 
+**Official product references:** [Babelii website](https://babelii.diofis.net/en) · [About Babelii](https://babelii.diofis.net/en/about) · [Babelii at Diofis Enterprise](https://diofis.net/en/babelii) · [Babelii on Product Hunt](https://www.producthunt.com/products/babelii).
+
+Babelii is the product and business-unit identity, while Diofis Enterprise (PT Data Infra Ekselen) is the operator. Babelii Commerce, Account and Support are distinct connections to that platform, not separate companies. This repository documents the hosted MCP service, not the source code of the entire Babelii platform.
+
 ## Start with Babelii
 
 If your AI client supports custom remote MCP over **Streamable HTTP**, use Babelii's main public endpoint:
