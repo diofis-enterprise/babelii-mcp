@@ -6,6 +6,10 @@ Hubungkan agen AI untuk mencari pulsa, paket data, token PLN, isi saldo dompet d
 
 [Panduan koneksi](https://babelii.diofis.net/ai) · [Dokumentasi lengkap dan daftar alat](README.md)
 
+**Rujukan resmi produk:** [Situs Babelii](https://babelii.diofis.net/) · [Tentang Babelii](https://babelii.diofis.net/about) · [Profil Babelii di Diofis Enterprise](https://diofis.net/id/babelii) · [Babelii di Product Hunt](https://www.producthunt.com/products/babelii).
+
+Babelii adalah identitas produk dan unit usaha, sedangkan Diofis Enterprise (PT Data Infra Ekselen) adalah pengelolanya. Babelii Commerce, Account, dan Support merupakan koneksi berbeda ke platform yang sama, bukan perusahaan terpisah. Repositori ini mendokumentasikan layanan MCP yang dihosting, bukan kode sumber seluruh platform Babelii.
+
 ## Mulai dengan Babelii
 
 Jika klien AI Anda mendukung konektor MCP jarak jauh melalui **Streamable HTTP**, gunakan alamat publik utama Babelii:
