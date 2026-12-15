@@ -20,15 +20,16 @@ This endpoint does not require a Babelii login. Use its [JSON configuration](../
 - **search_help**
 - **order_status**
 - **contact_support**
+- **reply_ticket**
 - **ticket_status**
 
-The list above was checked against the live endpoint. Clients discover the current tool schemas and annotations at connection time.
+This list describes the supported connector contract. Clients discover the current tool schemas and annotations at connection time; verify that a tool is available in your connection before using it.
 
 ## Permissions and scope
 
-Ticket tools can create or update support requests. Keep permission prompts enabled and use them when the user asks. These endpoints provide no purchase execution, cancellation or refund execution tools.
+Ticket tools can create or update support requests. Keep permission prompts enabled and use them when the user asks. Use `reply_ticket` only on an existing ticket, after the user confirms the exact message. Pass its `reference`, `ticket_key` and `message`; a reply may reopen a closed ticket. If the result is uncertain, check `ticket_status` before any further action; do not blindly retry the write. This endpoint provides no purchase execution, cancellation or refund execution tools.
 
-For order status, use a reference returned by Babelii. A full tracking link may provide more information than an order number. Keep ticket access codes private. Answer policy questions from the official help results.
+For order status, use a reference returned by Babelii. A full tracking link may provide more information than an order number. Keep the returned `ticket_key` private. Answer policy questions from the official help results.
 
 This connector focuses on physical goods and help. For digital-product ordering, choose [Commerce](commerce.md), or [Account](account.md) for authorized account operations.
 
