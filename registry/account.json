@@ -1,10 +1,10 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "net.diofis/babelii-account",
-  "description": "Pay from your Babelii balance, top up, see account history and open support tickets. Sign in once.",
-  "title": "Babelii Account",
-  "version": "1.2.1",
-  "websiteUrl": "https://babelii.diofis.net/ai#akun",
+  "description": "Saldo Babelii, top up saldo, riwayat transaksi, tiket bantuan. Izin & limit belanja. Login akun.",
+  "title": "Babelii Account - PPOB MCP AI Agent | OAuth 2.1 + PKCE S256",
+  "version": "1.2.2",
+  "websiteUrl": "https://babelii.diofis.net/ai#account",
   "remotes": [
     {
       "type": "streamable-http",
