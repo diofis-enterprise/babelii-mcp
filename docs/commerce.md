@@ -23,20 +23,22 @@ This endpoint does not require a Babelii login. Use its [JSON configuration](../
 - **ask_abel**
 - **prepare_purchase**
 - **inquire_purchase**
-- **execute_purchase**
+- **create_guest_payment_link**
 - **purchase_status**
 - **renew_purchase**
 - **contact_support**
 - **reply_ticket**
 - **ticket_status**
 
-The list above was checked against the live endpoint. Clients discover the current tool schemas and annotations at connection time.
+This list describes the Commerce interface in the 1.7.1 source contract. Clients must use the tool names, schemas and annotations advertised by their actual connection. This guide does not establish which revision is deployed.
 
 ## Try it
 
 > Search DANA products with search_products. Show names and prices. Do not prepare or place an order.
 
-Purchases require the buyer to approve the prepared summary before execute_purchase. For listings found through search_marketplace, follow each result’s order_via and buy_url.
+Use `prepare_purchase` to obtain a quote, then present the product, masked destination, quoted amount and payment method for the buyer’s explicit approval. After approval of the unchanged, unexpired quote and acceptance of the terms, use the listed `create_guest_payment_link` tool with the returned `intent_id` and `quote_version`, `confirmed=true`, `terms_accepted=true`, and an offered `channel` only if the buyer selected it. Do not send account-only payment options. The result creates an unpaid order and payment link, not a payment or fulfilled product. Hand the returned `payment_url` to the buyer. If execution is uncertain, inspect the existing intent with `purchase_status` rather than creating a replacement order.
+
+For listings found through `search_marketplace`, follow each result’s `order_via` and `buy_url`.
 
 ## Troubleshooting
 
