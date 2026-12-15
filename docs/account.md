@@ -23,7 +23,7 @@ Sign in through the browser authorization flow of an MCP client that supports OA
 
 Open /mcp and follow the sign-in prompt.
 
-Account tools follow the scopes you granted. The server challenges anonymous requests with HTTP 401 and OAuth resource metadata. The account can authorize balance-funded orders and access to its own information. Read-only account grants and ordering grants are separate. Check the actual summary for the payment method before approving a purchase.
+Account tools follow the scopes you granted. The server challenges anonymous requests with HTTP 401 and OAuth resource metadata. The account can authorize balance-funded orders and access to its own information. Read-only account grants and ordering grants are separate. Check the actual summary for the payment method before approving a purchase. Use only the tools and fields advertised for the current grant; do not infer ordering permission from account-data access or account-data access from an ordering grant.
 
 ## Authentication, permissions and spending controls
 
@@ -48,4 +48,4 @@ Commerce, Support dan koneksi publik LobeHub tetap tidak memerlukan akun Babelii
 
 If tools do not appear, check the HTTP endpoint, connection status, and whether your current agent has the connector enabled. Reopen the session after changing configuration. For the account endpoint, review the OAuth state and granted scopes.
 
-[Connection guide](https://babelii.diofis.net/en/ai) · [Privacy](https://babelii.diofis.net/en/privacy-policy) · [Terms](https://babelii.diofis.net/en/terms-of-service) · [All endpoints](../README.md#choose-an-endpoint)
+[Connection guide](https://babelii.diofis.net/en/ai) · [Privacy](https://babelii.diofis.net/en/privacy-policy) · [Terms](https://babelii.diofis.net/en/terms-of-service) · [All endpoints](../README.md#dedicated-endpoints)
