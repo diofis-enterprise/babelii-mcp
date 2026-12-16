@@ -27,14 +27,14 @@ This list describes the supported connector contract. Clients discover the curre
 
 ## Permissions and scope
 
-Ticket tools can create or update support requests. Keep permission prompts enabled and use them when the user asks. Use `reply_ticket` only on an existing ticket, after the user confirms the exact message. Pass its `reference`, `ticket_key` and `message`; a reply may reopen a closed ticket. If the result is uncertain, check `ticket_status` before any further action; do not blindly retry the write. This endpoint provides no purchase execution, cancellation or refund execution tools.
+Ticket tools can create or update support requests. Obtain the user's approval of the message before sending it. Use `reply_ticket` only on an existing ticket, after the user confirms the exact message. Pass its `reference`, `ticket_key` and `message`; a reply may reopen a closed ticket. If the result is uncertain, check `ticket_status` before any further action; do not blindly retry the write. This endpoint provides no purchase execution, cancellation or refund execution tools.
 
 For order status, use a reference returned by Babelii. A full tracking link may provide more information than an order number. Keep the returned `ticket_key` private. Answer policy questions from the official help results.
 
-This connector focuses on physical goods and help. For digital-product ordering, choose [Commerce](commerce.md), or [Account](account.md) for authorized account operations.
+This connector is limited to eligible physical-goods discovery and help. It does not support digital-product ordering, account operations or payment execution. Respect the current connector's capabilities and do not attempt to bypass its limits.
 
 ## Troubleshooting
 
-If tools do not appear, check the HTTP endpoint, connection status, and whether your current agent has the connector enabled. Reopen the session after changing configuration. For the account endpoint, review the OAuth state and granted scopes.
+If tools do not appear, check the HTTP endpoint, connection status, and whether your current agent has the connector enabled. Reopen the session after changing configuration. Use only the tools available in this connector.
 
-[Connection guide](https://babelii.diofis.net/en/ai) · [Privacy](https://babelii.diofis.net/en/privacy-policy) · [Terms](https://babelii.diofis.net/en/terms-of-service) · [All endpoints](../README.md#choose-an-endpoint)
+[Connection guide](https://babelii.diofis.net/en/ai) · [Privacy](https://babelii.diofis.net/en/privacy-policy) · [Terms](https://babelii.diofis.net/en/terms-of-service) · [All endpoints](../README.md#dedicated-endpoints)
