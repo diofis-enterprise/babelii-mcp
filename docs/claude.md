@@ -4,6 +4,13 @@ Physical-goods discovery, approved help, order status and support tickets for th
 
 Pencarian barang fisik, artikel bantuan, status pesanan, dan tiket untuk konektor Claude.
 
+## Directory publication checklist
+
+- Preserve the existing Marketplace & Help connector and its scope.
+- Separate the main public MCP endpoint from the dedicated Claude adapter.
+- Verify directory URL, listing type, endpoint and public visibility before advertising a directory installation link; do not infer a plugin bundle from the slug.
+- Keep both existing entries unchanged in the directory; no endpoint, manifest, tool or authorization changes.
+
 ## Connect
 
     https://babelii.diofis.net/mcp/claude/
