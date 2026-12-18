@@ -29,6 +29,16 @@ The corporate profile explains the product and operator; it is not an execution 
 
 Bahasa Indonesia: [profil Babelii](https://diofis.net/babelii), [panduan AI](https://babelii.diofis.net/ai), [privasi](https://babelii.diofis.net/privacy-policy), [syarat layanan](https://babelii.diofis.net/terms-of-service), dan [kontak](https://babelii.diofis.net/contact).
 
+## LobeHub Root listing refresh
+
+Scope: synchronize the existing public guest listing (`lhm.plugin.json`) with the consolidated Root MCP metadata at `https://babelii.diofis.net/mcp`. Retain the existing listing identifier, endpoint, wire version, 14 guest tools, six prompts and four resources. Do not add account_overview, purchase_history or pesanan_saya to this guest listing. The separate Account and Support listings, transport, runtime authorization and transactional behavior are outside this change.
+
+Acceptance and publication:
+1. Compare the candidate against the deployed Root's read-only initialize, tools/list, prompts/list and resources/list metadata. Take all pages if applicable; do not call tools or read resource contents. Check the exact public projection (including descriptions, input and output schemas, titles and annotations); fail on missing or unexpected names and any difference. Check version and endpoint separately.
+2. Confirm that the existing identity, public guest boundary, prompts, resources and listing metadata remain unchanged, and that no required inputs are added or removed. Report the serialized tool metadata size before and after, rather than treating a static listing as a live context-footprint or OAuth measurement.
+3. Review and integrate the candidate through its pull request. Publish an update to the existing LobeHub listing using an authorized publisher; do not create a duplicate listing or bump the shared server version just to refresh metadata. If the publisher requires a new listing revision, record the constraint before proceeding.
+4. Retrieve the published manifest and repeat the exact projection check against the deployed Root. Record the source revision, listing identifier, publication result and observed manifest parity. This metadata-only gate is not proof of OAuth/client transaction acceptance. Never include credentials or customer data in the evidence.
+
 ## Offline Python and JavaScript client examples
 
 The [offline examples](../examples/offline/) share 17 synthetic review cases. They demonstrate how a client can present the next safe review step when a quote expires, access is missing, a payment method changes, or a transaction outcome is uncertain.
