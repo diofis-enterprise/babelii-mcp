@@ -4,12 +4,18 @@ Physical-goods discovery, approved help, order status and support tickets for th
 
 Pencarian barang fisik, artikel bantuan, status pesanan, dan tiket untuk konektor Claude.
 
-## Directory publication checklist
+## Claude connections and directory links / Koneksi dan tautan direktori
 
-- Preserve the existing Marketplace & Help connector and its scope.
-- Separate the main public MCP endpoint from the dedicated Claude adapter.
-- Verify directory URL, listing type, endpoint and public visibility before advertising a directory installation link; do not infer a plugin bundle from the slug.
-- Keep both existing entries unchanged in the directory; no endpoint, manifest, tool or authorization changes.
+| Connection / Koneksi | Scope / Cakupan | Installation / Pemasangan |
+| --- | --- | --- |
+| Babelii Marketplace & Help | Dedicated physical-goods discovery, help, order status and support tickets; no purchase or payment execution. / Pencarian barang fisik, bantuan, status pesanan dan tiket; tanpa eksekusi pesanan atau pembayaran. | [Claude Directory](https://claude.ai/directory/babelii), endpoint `https://babelii.diofis.net/mcp/claude/` |
+| Babelii Main (public root MCP) | General Babelii public connection, including PPOB discovery and guest checkout subject to the advertised tools and buyer confirmation. / Koneksi publik umum, termasuk pencarian PPOB dan checkout tamu sesuai alat yang tersedia dan persetujuan pembeli. | [Manual setup / Pemasangan manual](../README.md#start-with-babelii), endpoint `https://babelii.diofis.net/mcp` |
+
+The dedicated Marketplace & Help listing was visible in the public Claude Directory on 18 December 2026, with five tools and no Babelii sign-in requirement. The owner reported a second listing as published under `https://claude.ai/directory/babelii-main`; the signed-out directory check did not resolve that page or return it in the Babelii search. Its public availability, listing type (connector or plugin), and displayed scope remain unverified. Until verified, use the manual root setup for the main connection rather than advertising the second directory URL as an installation link.
+
+Listing Marketplace & Help terlihat di direktori publik Claude pada 18 Desember 2026, dengan lima alat dan tanpa kewajiban login Babelii. Pemilik melaporkan listing kedua berstatus Published; pemeriksaan tanpa login belum dapat membuka halaman itu atau menemukannya dalam pencarian Babelii. Jenis listing, cakupan yang ditampilkan, dan akses publiknya belum terverifikasi. Sementara itu, gunakan pemasangan manual endpoint utama.
+
+Do not treat the two endpoint scopes as interchangeable. A directory listing is not proof that an Agent Skill or plugin bundle is installed, nor that account permissions or payment execution are available. Keep the existing dedicated connector available; verify the second listing before adding its installation link to public surfaces.
 
 ## Connect
 
