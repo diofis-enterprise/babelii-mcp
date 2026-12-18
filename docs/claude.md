@@ -1,23 +1,26 @@
-# Babelii Marketplace & Help for Claude
+# Babelii in Claude / Babelii di Claude
 
-Physical-goods discovery, approved help, order status and support tickets for the Claude connector.
+## English
 
-Pencarian barang fisik, artikel bantuan, status pesanan, dan tiket untuk konektor Claude.
+Choose the connection for your task. Open its directory page, connect it and enable it in your chat. If the listing is unavailable, add the matching URL as a custom Streamable HTTP connector in Claude. Check the tools available in your session.
 
-## Claude connections and directory links / Koneksi dan tautan direktori
-
-| Connection / Koneksi | Scope / Cakupan | Installation / Pemasangan |
+| Claude Directory | Manual server URL | What you can do |
 | --- | --- | --- |
-| Babelii Marketplace & Help | Dedicated physical-goods discovery, help, order status and support tickets; no purchase or payment execution. / Pencarian barang fisik, bantuan, status pesanan dan tiket; tanpa eksekusi pesanan atau pembayaran. | [Claude Directory](https://claude.ai/directory/babelii), endpoint `https://babelii.diofis.net/mcp/claude/` |
-| Babelii Main (public root MCP) | General Babelii public connection, including PPOB discovery and guest checkout subject to the advertised tools and buyer confirmation. / Koneksi publik umum, termasuk pencarian PPOB dan checkout tamu sesuai alat yang tersedia dan persetujuan pembeli. | [Manual setup / Pemasangan manual](../README.md#start-with-babelii), endpoint `https://babelii.diofis.net/mcp` |
+| [Babelii Main](https://claude.ai/directory/babelii-main) | `https://babelii.diofis.net/mcp` | Find digital products and marketplace goods, check bills, prepare quotes, track orders and send or reply to support tickets. After confirmation and acceptance of terms, guest checkout creates a real unpaid order. Pay separately through the payment link. |
+| [Babelii Marketplace & Help](https://claude.ai/directory/babelii) | `https://babelii.diofis.net/mcp/claude/` | Find physical goods, read help, check an existing order, open a ticket and check its status. No Babelii sign-in, checkout, payment or ticket replies. |
 
-The dedicated Marketplace & Help listing was visible in the public Claude Directory on 18 December 2026, with five tools and no Babelii sign-in requirement. The owner reported a second listing as published under `https://claude.ai/directory/babelii-main`; the signed-out directory check did not resolve that page or return it in the Babelii search. Its public availability, listing type (connector or plugin), and displayed scope remain unverified. Until verified, use the manual root setup for the main connection rather than advertising the second directory URL as an installation link.
+Main offers optional sign-in to read your own account summary and order history. Root OAuth does not grant permission to spend your balance. See the [full action and permission guide](https://babelii.diofis.net/en/ai/claude#root-capabilities). If a result is unclear, check the existing order or ticket before trying again.
 
-Listing Marketplace & Help terlihat di direktori publik Claude pada 18 Desember 2026, dengan lima alat dan tanpa kewajiban login Babelii. Pemilik melaporkan listing kedua berstatus Published; pemeriksaan tanpa login belum dapat membuka halaman itu atau menemukannya dalam pencarian Babelii. Jenis listing, cakupan yang ditampilkan, dan akses publiknya belum terverifikasi. Sementara itu, gunakan pemasangan manual endpoint utama.
+## Bahasa Indonesia
 
-Do not treat the two endpoint scopes as interchangeable. A directory listing is not proof that an Agent Skill or plugin bundle is installed, nor that account permissions or payment execution are available. Keep the existing dedicated connector available; verify the second listing before adding its installation link to public surfaces.
+Buka halaman direktori yang sesuai, hubungkan ke Claude, lalu aktifkan di percakapan. Bila belum muncul, tambahkan alamat yang sesuai sebagai konektor khusus Streamable HTTP. Periksa alat yang tersedia di sesi Anda.
 
-## Connect
+- [Babelii Main](https://claude.ai/directory/babelii-main) · `https://babelii.diofis.net/mcp` untuk mencari produk digital atau barang fisik, cek tagihan, menyiapkan penawaran, melacak pesanan, serta membuka dan membalas tiket. Setelah Anda mengonfirmasi dan menyetujui ketentuan, pesanan tamu dibuat dengan status belum dibayar. Bayar terpisah melalui tautan pembayaran. Login Root opsional hanya untuk membaca ringkasan akun dan riwayat pesanan Anda. Izin ini tidak memberi hak untuk membelanjakan saldo.
+- [Babelii Marketplace & Help](https://claude.ai/directory/babelii) · `https://babelii.diofis.net/mcp/claude/` untuk mencari barang fisik, membaca bantuan, mengecek pesanan, membuka tiket, dan memeriksa status tiket tanpa login Babelii. Tidak tersedia pembuatan pesanan, pembayaran, atau balasan tiket.
+
+Jika hasilnya belum jelas, cek pesanan atau tiket yang sudah ada sebelum mencoba lagi. Lihat [panduan pemasangan](https://babelii.diofis.net/ai#hubungkan).
+
+## Marketplace & Help only / Khusus Marketplace & Help
 
     https://babelii.diofis.net/mcp/claude/
 
@@ -27,7 +30,7 @@ This endpoint does not require a Babelii login. Use its [JSON configuration](../
 
     codex mcp add babelii-claude --url https://babelii.diofis.net/mcp/claude/
 
-## Tools
+### Tools
 
 - **search_physical_goods**
 - **search_help**
@@ -37,7 +40,7 @@ This endpoint does not require a Babelii login. Use its [JSON configuration](../
 
 This list describes the supported connector contract. Clients must use the tools and schemas advertised by their actual connection; this guide does not establish the deployed revision.
 
-## Permissions and scope
+### Permissions and scope
 
 The connector can create a support request with the user's approval and read its status. This connector does not expose a ticket-reply tool. If creating a ticket has an uncertain outcome, reconcile the existing request before trying again. This endpoint provides no purchase execution, cancellation or refund execution tools.
 
@@ -45,7 +48,7 @@ For order status, use a reference returned by Babelii. A full tracking link may 
 
 This connector is limited to eligible physical-goods discovery and help. It does not support digital-product ordering, account operations or payment execution. Respect the current connector's capabilities and do not attempt to bypass its limits.
 
-## Troubleshooting
+### Troubleshooting
 
 If tools do not appear, check the HTTP endpoint, connection status, and whether your current agent has the connector enabled. Reopen the session after changing configuration. Use only the tools available in this connector.
 
