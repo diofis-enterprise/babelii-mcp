@@ -1,10 +1,12 @@
 # Babelii
 
+**English** · [Bahasa Indonesia](README.id.md)
+
 Connect your AI agent to Babelii, an Indonesian PPOB and commerce platform operated by PT Data Infra Ekselen under the Diofis Enterprise brand.
 
 Search for mobile credit (pulsa), data packages, PLN electricity tokens, e-wallet top-ups and bill payments. Browse vendor listings for physical goods, food, services and hotspot vouchers through the marketplace tools.
 
-[Connection guide](https://babelii.diofis.net/en/ai) · [Bahasa Indonesia](README.id.md) · [Hermes plugin](https://github.com/diofis-enterprise/babelii-hermes)
+[Connection guide](https://babelii.diofis.net/en/ai) · [Hermes plugin](https://github.com/diofis-enterprise/babelii-hermes)
 
 **Official product references:** [Babelii website](https://babelii.diofis.net/en) · [About Babelii](https://babelii.diofis.net/en/about) · [Babelii at Diofis Enterprise](https://diofis.net/en/babelii) · [Babelii on Product Hunt](https://www.producthunt.com/products/babelii).
 
