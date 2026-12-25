@@ -67,6 +67,12 @@ Agen mencari produk, lalu menyiapkan ringkasan berisi produk, nomor tujuan, harg
 
 Pelanggan yang ingin memakai saldo atau mengizinkan pembacaan informasi akun bisa menggunakan [Babelii Account dengan login OAuth](https://babelii.diofis.net/ai#account). Hak akses dan batasnya mengikuti persetujuan pemilik akun. Babelii Account mendukung OAuth 2.1 authorization code dengan PKCE S256, DCR, dokumen metadata client ID dan token akun pribadi sebagai alternatif. Pelajari [autentikasi, izin dan kontrol belanja](docs/account.md#autentikasi-izin-dan-kontrol-belanja). Koneksi publik tetap tanpa login.
 
+Pembaruan layanan dan kebijakan terbaru yang perlu diperhatikan:
+
+- **Akses gabungan pada satu koneksi:** koneksi akun yang disetujui dapat membawa beberapa cakupan (*combined access*) sesuai izin pada halaman persetujuan.
+- **Batas & keamanan:** pesanan tamu dan akun baru dapat dikenai batas nominal transaksi; setiap *wallet* dibatasi maksimal **3 permintaan top-up yang sedang menunggu** bersamaan; mengganti email akun mereset status verifikasi sampai dikonfirmasi ulang; tiket dukungan melewati tinjauan staf terlebih dahulu sebelum dapat dibaca agen AI internal.
+- **Panduan publik & pelacakan:** [Panduan ChatGPT](https://babelii.diofis.net/chatgpt), [Google Chat™](https://babelii.diofis.net/google-chat), dan pelacakan pesanan publik di [`/track/ord`](https://babelii.diofis.net/track/ord).
+
 Baca [privasi](https://babelii.diofis.net/privacy-policy), [syarat layanan](https://babelii.diofis.net/terms-of-service), dan [pengembalian dana](https://babelii.diofis.net/return-policy) sebelum bertransaksi.
 
 ## Metadata
