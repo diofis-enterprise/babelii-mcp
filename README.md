@@ -131,7 +131,15 @@ Account supports OAuth 2.1 authorization code with PKCE S256, DCR and client ID 
 
 Tool calls are sent to babelii.diofis.net. Ordering sends the buyer and recipient information required for fulfilment. A catalogue search can be tried without supplying a personal recipient number.
 
-Keep client approval prompts enabled for actions that prepare purchases, place orders, or write support messages. Payment links open in the buyer's browser. Read the current policies before transacting:
+Keep client approval prompts enabled for actions that prepare purchases, place orders, or write support messages. Payment links open in the buyer's browser.
+
+Recent service and policy updates to note:
+
+- **Combined access on one connection:** authorized account connections can carry combined scopes as approved on the consent page.
+- **Limits & security:** guest orders and new accounts may have lower transaction amount limits; each wallet may hold at most **3 waiting top-up requests** at once; changing an account email resets verification until re-confirmed; support tickets undergo staff review before being made readable to an internal AI agent.
+- **Public guides & tracking:** [ChatGPT guide](https://babelii.diofis.net/en/chatgpt), [Google Chat™ ordering](https://babelii.diofis.net/google-chat), and public order tracking at [`/track/ord`](https://babelii.diofis.net/track/ord).
+
+Read the current policies before transacting:
 
 - [Privacy](https://babelii.diofis.net/en/privacy-policy)
 - [Terms](https://babelii.diofis.net/en/terms-of-service)
