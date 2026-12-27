@@ -106,7 +106,7 @@ The live service currently exposes these public tools:
 | search_help | Find official Babelii help articles. |
 | prepare_purchase | Prepare a quote for buyer approval. |
 | inquire_purchase | Look up a bill or recipient when required. |
-| execute_purchase | Place a prepared order after buyer confirmation. |
+| execute_purchase | Place a prepared order after buyer confirmation (guest Commerce exposes `create_guest_payment_link` instead). |
 | purchase_status | Check an order using a supported reference. |
 | renew_purchase | Refresh an unexecuted quote. |
 | contact_support | Open a support ticket at the buyer's request. |
@@ -136,7 +136,7 @@ Keep client approval prompts enabled for actions that prepare purchases, place o
 - [Privacy](https://babelii.diofis.net/en/privacy-policy)
 - [Terms](https://babelii.diofis.net/en/terms-of-service)
 - [Refund policy](https://babelii.diofis.net/en/return-policy)
-- [Support](https://babelii.diofis.net/en/contact)
+- [Support](https://babelii.diofis.net/en/contact) (also via WhatsApp, Telegram, and Google Chat™)
 
 ## Repository and versions
 
@@ -147,7 +147,7 @@ This repository publishes connection configuration, marketplace metadata and doc
 - **server.json** describes the existing net.diofis/babelii MCP Registry entry.
 - **assets/babelii.png** is the official product logo.
 
-The MCP Registry entry is version **1.1.2**. The service server card and LobeHub declaration are version **1.7.0** at publication. Registry metadata revisions and service revisions are maintained separately.
+Official MCP Registry package versions are **1.1.2** (`net.diofis/babelii`), **1.2.2** (`net.diofis/babelii-account`), and **1.0.2** (`net.diofis/babelii-support`). The shared *contract/wire version* and LobeHub declaration are **1.7.0**, while the Commerce Server Card contract is **1.7.1**. Registry metadata revisions and service contract revisions are maintained separately.
 
 [Live server card](https://babelii.diofis.net/mcp/commerce/server-card) · [Official registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=net.diofis%2Fbabelii&version=latest)
 

@@ -67,10 +67,10 @@ Agen mencari produk, lalu menyiapkan ringkasan berisi produk, nomor tujuan, harg
 
 Pelanggan yang ingin memakai saldo atau mengizinkan pembacaan informasi akun bisa menggunakan [Babelii Account dengan login OAuth](https://babelii.diofis.net/ai#account). Hak akses dan batasnya mengikuti persetujuan pemilik akun. Babelii Account mendukung OAuth 2.1 authorization code dengan PKCE S256, DCR, dokumen metadata client ID dan token akun pribadi sebagai alternatif. Pelajari [autentikasi, izin dan kontrol belanja](docs/account.md#autentikasi-izin-dan-kontrol-belanja). Koneksi publik tetap tanpa login.
 
-Baca [privasi](https://babelii.diofis.net/privacy-policy), [syarat layanan](https://babelii.diofis.net/terms-of-service), dan [pengembalian dana](https://babelii.diofis.net/return-policy) sebelum bertransaksi.
+Baca [privasi](https://babelii.diofis.net/privacy-policy), [syarat layanan](https://babelii.diofis.net/terms-of-service), dan [pengembalian dana](https://babelii.diofis.net/return-policy) sebelum bertransaksi. Dukungan manusia tersedia lewat [halaman kontak](https://babelii.diofis.net/contact), WhatsApp, Telegram, dan Google Chat™.
 
 ## Metadata
 
-Repo ini memuat konfigurasi koneksi, dokumentasi, logo, metadata registry server.json, serta deklarasi LobeHub lhm.plugin.json yang dibangkitkan dari endpoint aktif. Versi registry saat diterbitkan adalah 1.1.2 dan versi layanan 1.7.0.
+Repo ini memuat konfigurasi koneksi, dokumentasi, logo, metadata registry server.json, serta deklarasi LobeHub lhm.plugin.json yang dibangkitkan dari endpoint aktif. Versi paket Official MCP Registry saat ini adalah **1.1.2** (`net.diofis/babelii`), **1.2.2** (`net.diofis/babelii-account`), dan **1.0.2** (`net.diofis/babelii-support`). Versi kontrak/layanan bersama dan deklarasi LobeHub adalah **1.7.0**, sedangkan kontrak Commerce Server Card adalah **1.7.1**.
 
 Pemelihara: Diofis Enterprise / PT Data Infra Ekselen.
