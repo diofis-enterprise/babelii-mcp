@@ -137,6 +137,8 @@ Keep client approval prompts enabled for actions that prepare purchases, place o
 - [Terms](https://babelii.diofis.net/en/terms-of-service)
 - [Refund policy](https://babelii.diofis.net/en/return-policy)
 - [Support](https://babelii.diofis.net/en/contact)
+- [Security & responsible disclosure](https://babelii.diofis.net/en/security) · [security.txt](https://babelii.diofis.net/.well-known/security.txt)
+- [mcpservers.org listing](https://babelii.diofis.net/en/ai)
 
 ## Repository and versions
 

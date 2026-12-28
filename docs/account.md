@@ -32,7 +32,7 @@ Babelii Account is the authenticated MCP surface of Babelii's Indonesian PPOB pl
 | Layer | Account access |
 | --- | --- |
 | Discovery | [OAuth protected resource metadata (RFC 9728)](https://babelii.diofis.net/.well-known/oauth-protected-resource/mcp/account) and [authorization server metadata (RFC 8414)](https://babelii.diofis.net/.well-known/oauth-authorization-server). |
-| Permissions | `commerce:read` for catalogue access, `commerce:order` for ordering, and `account:read` for read-only account information, subject to granted access. |
+| Permissions | `commerce:read` for catalogue access, `commerce:order` for ordering, `account:read` for read-only account information, and optional ticket-management scope (`can_ticket` / TicketDesk) where explicitly granted. Combined permissions can be approved on one connection; tickets requiring staff handling are reviewed by staff before being exposed to agents. |
 | Owner controls | Review permissions and spending limits per order, per hour and per day; manage and revoke connections in **AI agent tokens**. |
 | Transaction consent | Review the prepared product, recipient, total and payment method. Ordering requires the applicable permissions, enabled execution, backend limits and explicit buyer approval. |
 
@@ -40,7 +40,7 @@ OAuth does not automatically grant ordering privileges or access to balance info
 
 ### Autentikasi, izin dan kontrol belanja
 
-Babelii Account mendukung OAuth 2.1 authorization code dengan PKCE S256, pendaftaran klien dinamis (DCR), dokumen metadata client ID dan pembaruan token. Token akun pribadi (Bearer) adalah alternatif untuk klien tanpa OAuth. Izin katalog, pemesanan dan data akun hanya baca terpisah; pemilik akun meninjau batas per pesanan, per jam dan per hari, serta dapat mencabut akses melalui AI agent tokens. Autentikasi tidak menggantikan persetujuan atas rincian pembelian. Rujukan teknis adalah kedua dokumen metadata HTTPS pada tabel di atas.
+Babelii Account mendukung OAuth 2.1 authorization code dengan PKCE S256, pendaftaran klien dinamis (DCR), dokumen metadata client ID dan pembaruan token. Token akun pribadi (Bearer) adalah alternatif untuk klien tanpa OAuth. Izin katalog, pemesanan, data akun hanya baca, dan pengelolaan tiket (`can_ticket` / TicketDesk) bersifat terpisah dan dapat digabungkan dalam satu sambungan sesuai persetujuan; tiket tertentu ditinjau staf terlebih dahulu sebelum dapat dibaca agen. Pemilik akun meninjau batas per pesanan, per jam dan per hari, serta dapat mencabut akses melalui AI agent tokens. Autentikasi tidak menggantikan persetujuan atas rincian pembelian. Rujukan teknis adalah kedua dokumen metadata HTTPS pada tabel di atas.
 
 Commerce, Support dan koneksi publik LobeHub tetap tidak memerlukan akun Babelii. Konektor Marketplace & Help untuk ChatGPT dan Claude memiliki cakupan tersendiri, bukan akses saldo atau pemesanan Account.
 
@@ -48,4 +48,4 @@ Commerce, Support dan koneksi publik LobeHub tetap tidak memerlukan akun Babelii
 
 If tools do not appear, check the HTTP endpoint, connection status, and whether your current agent has the connector enabled. Reopen the session after changing configuration. For the account endpoint, review the OAuth state and granted scopes.
 
-[Connection guide](https://babelii.diofis.net/en/ai) · [Privacy](https://babelii.diofis.net/en/privacy-policy) · [Terms](https://babelii.diofis.net/en/terms-of-service) · [All endpoints](../README.md#dedicated-endpoints)
+[Connection guide](https://babelii.diofis.net/en/ai) · [Security](https://babelii.diofis.net/en/security) · [Privacy](https://babelii.diofis.net/en/privacy-policy) · [Terms](https://babelii.diofis.net/en/terms-of-service) · [All endpoints](../README.md#dedicated-endpoints)
